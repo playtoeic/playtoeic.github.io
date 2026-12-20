@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLAY TOEIC, Luyện thi TOEIC</title>
+<meta name="description" content="Lớp TOEIC 7-12 bạn ở Chùa Láng, học trực tiếp hoặc online, ký cam kết đầu ra 800+. Học thử 1 buổi miễn phí.">
+<meta property="og:title" content="PLAY TOEIC, Luyện TOEIC 4 tháng, ký cam kết đầu ra 800+">
+<meta property="og:description" content="Lớp 7-12 bạn ở Chùa Láng, giáo viên 975/990. Học thử 1 buổi miễn phí.">
+<meta property="og:image" content="https://playtoeic.github.io/img/og.png">
+<meta property="og:url" content="https://playtoeic.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/logo-vuong.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+/* Hallmark · shape: Candy Hill (sky with drifting clouds, cream cards, a meadow at the foot) · genre: playful · theme: custom · redesign: full · job: book · idea: "the course floats like a cloud over a candy hill: soft to step into, solid where it counts (cam kết, học phí)" · vibe: "butter sky, fluffy clouds, fuzzy pastel meadow"
+ * paper: oklch(96% 0.06 95) · accent: oklch(50% 0.12 255) · display: Baloo 2 · body: Be Vietnam Pro · hero: copy left, the roadmap card riding a big fluffy cloud right, a fuzzy grass slope with candies along the foot · nav: floating cream rail, a bottom pill on phones · footer: a meadow with resting clouds · imagery: the owner's photos and score sheets, the sky drawn in SVG · signature: the cloud that carries the 54-buổi roadmap
+ * axes: light/rounded-sans/cool · posture: playful · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R (the owner's copy runs long), kept every word and set it on cream cards so the sky stays quiet behind it */
+/* Hallmark · waive 79 · hero ends at y 722 above the drawn grass slope · the space under the hero is the hill itself, the page's ground */
+/* Hallmark · waive 77 · the schedule has the 7-day week board beside the picker · the week board is the object, built live from the choices */
+/* Hallmark · reworded #tt from h3 to p · F21 heading order */
+:root{color-scheme:light;
+ --sky-hi:#FFF1B8;--sky-lo:#FBF3D9;--card:#FFFCF2;--soft:#FFF6DA;--ink:#22364F;--mute:#4A5B70;--line:#EADFB4;
+ --butter:#F3E89E;--blonde:#FFF4BB;--deep:#E2CC66;--powder:#A9CCF2;--baby:#DCEBFA;--pist:#D3E7B4;--grass:#A8D08C;--grass-d:#7FB466;--grass-dd:#5E9A4C;--cherub:#F8C3CF;--peach:#F9D9B8;
+ --cta:#2F65A7;--cta-h:#2A5C99;--navy:#1F4C85;--on-cta:#FFFDF6;
+ --puff-hi:#FFFFFD;--puff-lo:#F1EEE8;--wood:#A0622D;--steel:#C9CED6;--outline:#141216;
+ --sh-soft:0 20px 40px -20px rgba(34,54,79,.35);--sh-card:0 12px 32px -16px rgba(34,54,79,.28),0 2px 4px rgba(34,54,79,.06);
+ --ring:rgba(47,101,167,.35);--veil:rgba(255,252,242,.94);--shade:rgba(120,110,70,.18);--dent:rgba(34,54,79,.08);
+ --font-body:"Be Vietnam Pro",system-ui,"Segoe UI",Arial,sans-serif;--font-display:"Baloo 2","Be Vietnam Pro",sans-serif;
+ --r-card:24px;--r-in:16px;--r-ctl:999px;--gap:clamp(24px,5vw,72px);
+ --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .22 0 0 0 0 .3 0 0 0 .45 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-padding-top:24px}
+body{margin:0;overflow-x:clip;color:var(--ink);font:16px/1.6 var(--font-body);background:linear-gradient(180deg,var(--sky-hi),var(--sky-lo) 60%,var(--blonde)) fixed}
+body::after{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;background:var(--grain);opacity:.28}
+h1,h2,h3,p{margin:0}
+h1,h2{overflow-wrap:break-word;min-width:0}
+a{color:inherit;text-underline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+::selection{background:var(--powder);color:var(--ink)}
+:focus-visible{outline:3px solid var(--cta);outline-offset:4px;border-radius:4px;transition:none}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,48px)}
+.big{font-family:var(--font-display);font-weight:800;line-height:.9;font-variant-numeric:tabular-nums}
+h2{font-size:clamp(1.75rem,3.4vw,3rem);line-height:1.1;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+section{padding-block:clamp(56px,8vw,112px);position:relative}
+.note{color:var(--mute);font-size:.92rem}
+.card{background:var(--card);border-radius:var(--r-card);box-shadow:var(--sh-card)}
+
+/* buttons: eight states */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:var(--r-ctl);background:var(--cta);color:var(--on-cta);font-weight:800;text-decoration:none;font-size:clamp(1rem,1.1vw,1.12rem);border:2px solid var(--cta);box-shadow:0 10px 20px -10px var(--cta);transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background-color .2s}
+.btn:hover{transform:translateY(-2px);background:var(--cta-h);border-color:var(--cta-h);box-shadow:0 16px 28px -12px var(--cta)}
+.btn:active{transform:translateY(1px);box-shadow:0 4px 8px -4px var(--cta)}
+.btn.ghost{background:var(--card);color:var(--navy);border-color:var(--navy);box-shadow:none}
+.btn.ghost:hover{background:var(--baby)}
+button:disabled,.btn[aria-disabled=true]{opacity:.5;cursor:not-allowed;transform:none}
+
+/* the sky: fixed clouds, marshmallows and candies drifting behind everything */
+.sky{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.sky > *{position:absolute}
+.cloud{display:block;filter:drop-shadow(0 24px 24px var(--shade));animation:bob calc(var(--t,9s) * .3) ease-in-out infinite alternate}
+.cloud.far{opacity:.75;filter:blur(3px)}
+.cloud.near{filter:blur(8px);opacity:.9}
+.mallow{width:var(--s,56px);aspect-ratio:1.15;border-radius:28%;background:linear-gradient(180deg,var(--puff-hi) 0 22%,var(--cherub) 22% 40%,var(--puff-hi) 40% 58%,var(--butter) 58% 76%,var(--puff-hi) 76%);box-shadow:inset -6px -8px 12px var(--dent),var(--sh-soft);animation:tumble var(--t,11s) ease-in-out infinite alternate}
+.mallow.blur{filter:blur(6px)}
+.candy{width:var(--s,20px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--puff-hi),var(--c,var(--cherub)) 55%);box-shadow:var(--sh-soft);animation:bob var(--t,7s) ease-in-out infinite alternate}
+@keyframes bob{from{transform:translate3d(0,0,0)}to{transform:translate3d(var(--dx,16px),var(--dy,-36px),0)}}
+@keyframes tumble{from{transform:translate3d(0,0,0) rotate(var(--r0,-12deg))}to{transform:translate3d(var(--dx,-12px),var(--dy,-28px),0) rotate(var(--r1,14deg))}}
+
+/* hero */
+.top{position:relative;padding-bottom:clamp(120px,14vw,200px)}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:1.12rem}
+.brand img{width:44px;height:44px;border-radius:12px}
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:var(--gap);align-items:center;padding-block:clamp(8px,2vw,32px) 0}
+.hero .logo{width:min(100%,340px);margin:0 0 24px;border-radius:28px;box-shadow:var(--sh-soft);transform:rotate(-2deg)}
+.hero h1{font-size:clamp(2rem,4.3vw,3.8rem);line-height:1.06;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+.hero p{font-size:clamp(1.05rem,1.4vw,1.22rem);max-width:40ch;margin-top:16px;color:var(--mute)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ride{position:relative;padding-top:clamp(40px,6vw,80px)}
+.ride .cloud{position:absolute;z-index:0;left:-8%;top:-4%;width:116%;height:auto;--t:6s;--dy:-26px;--dx:0px}
+.hill{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:clamp(150px,18vw,260px);z-index:0}
+.top > .wrap{position:relative;z-index:1}
+
+/* the roadmap card */
+.track{position:relative;z-index:1;background:var(--card);border-radius:28px;padding:clamp(20px,3vw,36px);display:grid;gap:16px;box-shadow:var(--sh-card)}
+.frame{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;align-items:end;min-height:clamp(200px,24vw,280px)}
+.frame .n{font-size:clamp(5.5rem,13vw,11rem);grid-row:span 3;align-self:end;color:var(--cta)}
+.frame .ph{font-weight:700;font-size:.92rem;color:var(--mute)}
+.frame .tt{font-size:clamp(1.35rem,2.4vw,2.05rem);line-height:1.15;font-weight:800;text-wrap:balance}
+.frame .goal{justify-self:start;background:var(--butter);border-radius:12px;padding:4px 12px;font-weight:800;font-size:.95rem;min-height:1.9em}
+.frame .goal:empty{visibility:hidden}
+.bar{display:flex;height:16px;border-radius:var(--r-ctl);overflow:hidden;background:var(--soft)}
+.bar i{display:block;height:100%;transform-origin:left center;background:var(--c)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.9rem;font-weight:400}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:8px;vertical-align:-1px;background:var(--c)}
+.k1{--c:var(--cta)}.k2{--c:var(--deep)}.k3{--c:var(--grass-d)}
+.seek{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center}
+.seek button{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:0;background:var(--cta);color:var(--on-cta);cursor:pointer;transition:transform .2s,background-color .2s}
+.seek button:hover{background:var(--cta-h);transform:scale(1.06)}
+.seek button:active{transform:scale(.96)}
+.seek button svg{width:20px;height:20px;fill:currentColor}
+.seek label{font-weight:700;font-size:.9rem}
+input[type=range]{width:100%;accent-color:var(--cta);height:44px;margin:0}
+.ticks{display:flex;justify-content:space-between;font-size:.8rem;font-weight:700;padding-inline:4px;color:var(--mute)}
+.frame .n,.frame .tt,.frame .goal,.bar i{will-change:transform}
+
+/* facts sit on the hill's crest */
+.facts{position:relative;z-index:2;margin-top:calc(-1 * clamp(88px,10vw,140px))}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.facts .f{padding:20px;background:var(--card);border-radius:var(--r-card);box-shadow:var(--sh-card)}
+.facts b{display:block;font-size:clamp(1.8rem,2.8vw,2.7rem);overflow-wrap:break-word;color:var(--cta)}
+.facts span{display:block;margin-top:8px;font-size:.95rem;color:var(--mute)}
+
+/* commitment */
+.promise{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--gap);align-items:start}
+.promise .lead{font-size:1.15rem;margin-top:16px;max-width:42ch}
+.promise .lead b{color:var(--cta)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:16px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border-radius:var(--r-card);padding:20px 24px;box-shadow:var(--sh-card)}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;font-family:var(--font-display);font-weight:800;font-size:1.6rem;color:var(--ink);background:radial-gradient(circle at 35% 30%,var(--puff-hi),var(--c,var(--powder)) 60%)}
+.steps li:nth-child(2){--c:var(--butter)}.steps li:nth-child(3){--c:var(--pist)}
+.steps h3{font-size:1.15rem;font-weight:800}
+.steps p{color:var(--mute);margin-top:4px}
+.marks{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.marks span{font-family:var(--font-display);font-weight:800;font-size:1.3rem;padding:4px 12px;border-radius:12px;background:var(--card);color:var(--navy);box-shadow:var(--sh-card)}
+.marks span:nth-last-child(-n+2){background:var(--cta);color:var(--on-cta)}
+.promise .btn{margin-top:20px}
+
+/* proof */
+.proof .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:var(--gap);align-items:center}
+.proof .score{font-size:clamp(6rem,15vw,13rem);color:var(--navy)}
+.proof .score small{font-size:clamp(1.75rem,4vw,3.5rem);color:var(--cta);margin-left:.12em}
+.proof h2{margin-top:16px}
+.proof .list{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.proof .list span{font-family:var(--font-display);font-weight:800;font-size:1.4rem;background:var(--card);color:var(--navy);border-radius:12px;padding:4px 12px;box-shadow:var(--sh-card)}
+.proof .list span:first-child{background:var(--butter)}
+.proof p{color:var(--mute);margin-top:16px;max-width:40ch}
+.proof a{color:var(--navy);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.cards figure{margin:0}
+.cards img{border-radius:20px;width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:var(--sh-soft)}
+.cards figcaption{margin-top:12px;font-size:.95rem;color:var(--mute)}
+.cards figcaption b{display:block;color:var(--ink)}
+.teach{margin:24px 0 0;max-width:340px}.teach img{width:100%;border-radius:20px;box-shadow:var(--sh-soft)}
+
+/* social */
+.social .grid{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:36px;align-items:start}
+.social figure{margin:0;background:var(--card);border-radius:var(--r-card);padding:clamp(12px,1.4vw,16px);box-shadow:var(--sh-card)}
+.social figure img{border-radius:12px;width:100%}
+.social figcaption{margin-top:12px;font-size:.95rem}
+.social figcaption b{font-family:var(--font-display);font-size:1.6rem;margin-right:8px;color:var(--cta)}
+.social .th{grid-column:span 7;grid-row:span 2}
+.social .ig,.social .fb{grid-column:span 5}
+.social .tk{grid-column:span 12}
+
+/* voices */
+.msgs,.sheets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px;align-items:start}
+.sheets{margin-top:24px}
+.sheets .w{grid-column:span 2}
+.voices figure{position:relative;margin:0;background:var(--card);border-radius:20px;padding:12px;box-shadow:var(--sh-card)}
+.voices img{width:100%;border-radius:12px}
+.voices figcaption{margin-top:12px;font-size:.92rem;font-weight:700}
+.stk{position:absolute;z-index:2;top:-16px;right:-8px;background:var(--powder);font-weight:800;font-size:.9rem;padding:4px 12px;border-radius:12px;box-shadow:var(--sh-soft);transform:rotate(6deg);white-space:nowrap}
+.voices figure:nth-child(even) .stk{right:auto;left:-8px;transform:rotate(-6deg);background:var(--butter)}
+
+/* lesson */
+.lesson .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:var(--gap);align-items:start}
+.clock{margin-top:24px}
+.run{height:68px;border-radius:20px;background:var(--card);overflow:hidden;box-shadow:var(--sh-card)}
+.run span{display:flex;align-items:center;height:100%;padding-inline:20px;font-weight:800;color:var(--on-cta);background:var(--cta);transform-origin:left center;will-change:transform}
+.mins{display:flex;justify-content:space-between;margin-top:8px;font-weight:700;font-size:.85rem;color:var(--mute)}
+.perks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px;background:var(--card);border-radius:var(--r-card);padding:clamp(20px,3vw,36px);box-shadow:var(--sh-card)}
+.perks h3{font-size:1.15rem;font-weight:800;margin-bottom:4px}
+.perks p{color:var(--mute);max-width:40ch}
+.app .lede{color:var(--mute);max-width:52ch;margin-top:12px;font-size:1.1rem}
+.app .shots{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:var(--gap);margin-top:32px;align-items:start}
+.app figure{margin:0}
+.app .s2{grid-row:span 2}
+.app img{width:100%;height:auto;border-radius:20px;box-shadow:var(--sh-soft)}
+.app figcaption{margin-top:8px;font-size:.92rem;color:var(--mute);max-width:46ch}
+.app .note{margin-top:24px}.real{margin:24px 0 0}.real img{width:100%;border-radius:20px;box-shadow:var(--sh-soft)}
+.real figcaption,.teach figcaption{margin-top:8px;font-size:.92rem;color:var(--mute)}
+.perks .real{margin:0}.perks .real.wide{grid-column:1/-1}
+.lesson .real:not(.wide){max-width:460px}
+.digger{display:flex;align-items:center;margin-top:20px;position:relative}
+.digger img{width:84px;height:84px;border-radius:20px;box-shadow:var(--sh-soft);animation:hop 1.1s ease-in-out infinite}
+.digger .hoe{position:absolute;z-index:1;left:64px;top:-8px;width:44px;height:66px;transform-origin:50% 95%;transform:rotate(-20deg);animation:dig 1.1s ease-in-out infinite}
+.hoe .shaft{fill:var(--wood);stroke:var(--outline);stroke-width:1.5}
+.hoe .blade{fill:var(--steel);stroke:var(--outline);stroke-width:2;stroke-linejoin:round}
+.digger span{margin-left:44px;font-weight:800;background:var(--butter);padding:4px 12px;border-radius:12px;transform:rotate(-4deg);box-shadow:var(--sh-soft)}
+@keyframes dig{0%,100%{transform:rotate(-35deg)}50%{transform:rotate(18deg)}}
+@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+/* fees */
+.fees-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px}
+.fees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:32px}
+.fee{border-radius:var(--r-card);padding:clamp(20px,2.4vw,32px);display:grid;gap:8px;align-content:start;background:var(--card);box-shadow:var(--sh-card);color:var(--navy)}
+.fee.hot{background:var(--baby)}
+.fee h3{font-size:1.1rem;font-weight:800}
+.fee .p{font-size:clamp(2.8rem,5vw,4.2rem)}
+.fee .p small{font-family:var(--font-body);font-size:1rem;font-weight:700;color:var(--mute)}
+.fee s{color:var(--mute)}
+.fee .per{font-weight:700}
+.calc{margin-top:28px;border-radius:var(--r-card);background:var(--card);box-shadow:var(--sh-card);padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:var(--gap);align-items:center}
+.calc h3{font-size:1.3rem;font-weight:800;margin-bottom:12px}
+.calc .opts{display:grid;gap:12px}
+.calc .res{text-align:right;background:var(--blonde);border-radius:var(--r-in);padding:20px}
+.calc .res b{display:block;font-size:clamp(2.8rem,5vw,4.4rem);color:var(--cta)}
+.calc .res span{color:var(--mute)}
+.promo{margin-top:20px}
+.terms{margin:12px 0 0;padding-left:1.2em;display:grid;gap:8px;font-weight:400}
+
+/* chips */
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+legend{font-weight:800;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:var(--r-ctl);border:2px solid var(--line);background:var(--card);font-weight:700;transition:background-color .15s,border-color .15s}
+.chips label:hover span{border-color:var(--powder);background:var(--baby)}
+.chips input:active+span{transform:scale(.97)}
+.chips input:checked+span{background:var(--navy);color:var(--on-cta);border-color:var(--navy)}
+.chips input[type=checkbox]:checked+span::before{content:"✓\00a0"}
+.chips input:disabled+span{background:var(--soft);color:var(--mute);border-style:dashed;cursor:not-allowed}
+.pick legend small{font-weight:400;color:var(--mute)}
+.chips input:focus-visible+span{outline:3px solid var(--cta);outline-offset:2px}
+
+/* schedule */
+.sched{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:var(--gap);align-items:start}
+.pick{display:grid;gap:20px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;background:var(--card);border-radius:var(--r-card);padding:12px;box-shadow:var(--sh-card)}
+.day{border-radius:var(--r-in);background:var(--soft);padding:12px 4px;text-align:center;display:grid;gap:8px;min-height:152px;align-content:start}
+.day b{font-size:.95rem}
+.day .slot{overflow-wrap:anywhere;border-radius:12px;background:var(--powder);font-weight:700;font-size:.8rem;padding:8px 4px;line-height:1.25}
+.day.sun .slot{background:var(--butter)}
+.out{margin-top:16px;font-size:1.05rem}
+.out b{color:var(--cta)}
+
+/* path */
+.path ol{list-style:none;margin:36px 0 0;padding:clamp(8px,2vw,24px) clamp(20px,3vw,36px);background:var(--card);border-radius:var(--r-card);box-shadow:var(--sh-card)}
+.path li{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-top:2px dashed var(--line)}
+.path li .i{font-family:var(--font-display);font-weight:800;color:var(--cta);font-size:1.6rem}
+.path li .t{font-size:clamp(1.05rem,1.4vw,1.22rem);font-weight:400}
+.path li .g{font-weight:800;background:var(--butter);border-radius:12px;padding:4px 12px;font-size:.9rem}
+.path .stage{grid-template-columns:1fr;border-top:0;padding:24px 0 4px}
+.path .stage h3{font-size:1.1rem;font-weight:800;color:var(--mute)}
+
+/* mock */
+.mock .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--gap);align-items:center}
+.mock .price{font-variant-numeric:tabular-nums;font-size:clamp(5rem,12vw,10rem);color:var(--cta)}
+.mock .price small{font-variant-numeric:tabular-nums;font-family:var(--font-body);font-size:1.1rem;color:var(--mute);font-weight:700}
+.mock h2{margin-top:16px}
+.mock .real{max-width:420px}
+.mock .free{margin-top:12px;font-size:1.12rem;max-width:36ch}
+.mock dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;margin:0;background:var(--card);border-radius:var(--r-card);padding:clamp(20px,3vw,32px);box-shadow:var(--sh-card)}
+.mock dt{font-weight:800}
+.mock dd{margin:0;color:var(--mute)}
+
+/* level */
+.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.levels div{background:var(--card);border-radius:var(--r-card);padding:20px;box-shadow:var(--sh-card)}
+.levels div::before{content:"";display:block;width:28px;height:28px;border-radius:50%;margin-bottom:12px;background:radial-gradient(circle at 35% 30%,var(--puff-hi),var(--c,var(--powder)) 60%)}
+.levels div:nth-child(2){--c:var(--butter)}.levels div:nth-child(3){--c:var(--pist)}.levels div:nth-child(4){--c:var(--cherub)}
+.levels h3{font-size:1.2rem;font-weight:800}
+.levels p{color:var(--mute);margin-top:4px}
+.level .note{margin-top:28px}
+
+/* sponsor */
+.sponsor figure{margin:0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:var(--gap);align-items:end}
+.sponsor img{border-radius:var(--r-card);width:100%;box-shadow:var(--sh-soft)}
+.sponsor figcaption p{color:var(--mute);margin-top:12px}
+
+/* the meadow at the foot */
+.meadow{position:relative;margin-top:clamp(40px,6vw,80px);background:linear-gradient(180deg,var(--grass),var(--grass-d) 70%,var(--grass-dd))}
+.meadow::before{content:"";position:absolute;inset:0;background:var(--grain);opacity:.5;mix-blend-mode:multiply;pointer-events:none}
+.meadow .crest{position:absolute;left:0;right:0;bottom:100%;width:100%;height:clamp(60px,8vw,120px);display:block}
+.visit{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:var(--gap);align-items:end;position:relative;z-index:1;padding-top:clamp(24px,4vw,56px)}
+.visit > div{background:var(--card);border-radius:var(--r-card);padding:clamp(20px,3vw,36px);box-shadow:var(--sh-card)}
+.visit h2{font-size:clamp(2rem,4.6vw,4rem)}
+.addr{font-size:clamp(1.15rem,1.6vw,1.4rem);margin-top:16px;max-width:30ch}
+.visit .note{margin-top:8px}
+.visit .real{max-width:360px}
+.visit dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;margin:0;background:var(--card);border-radius:var(--r-card);padding:24px;box-shadow:var(--sh-card)}
+.visit dt{font-weight:800}
+.visit dd{margin:0;color:var(--mute)}.visit dd a{white-space:nowrap}
+.visit .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.rest{position:absolute;pointer-events:none;filter:drop-shadow(0 16px 12px var(--shade))}
+footer{position:relative;z-index:1;color:var(--ink);padding-block:32px 40px;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;background:var(--veil);border-radius:var(--r-card);padding:20px 24px;max-width:calc(1240px - 2 * clamp(16px,4vw,48px))}
+
+/* nav: a floating cream rail, a bottom pill on phones */
+nav{position:fixed;z-index:50;display:flex;gap:4px 20px;align-items:center;background:var(--card);box-shadow:var(--sh-card)}
+nav a{text-decoration:none;padding:8px 16px;border-radius:var(--r-ctl);transition:background-color .15s}
+nav a:not(.keep):hover{background:var(--baby)}
+nav a:not(.keep):active{background:var(--powder)}
+nav a.keep{background:var(--cta);color:var(--on-cta);font-weight:800}
+nav a.keep:hover{background:var(--cta-h)}
+@media (min-width:901px){nav{right:16px;top:50%;transform:translateY(-50%);flex-direction:column;align-items:stretch;gap:4px;padding:8px;border-radius:var(--r-card)}}
+@media (max-width:900px){nav{left:8px;right:8px;bottom:8px;justify-content:space-between;gap:4px;padding:4px;border-radius:var(--r-ctl);flex-wrap:nowrap}nav a{flex:none;padding:12px 8px;font-size:.85rem;white-space:nowrap}nav a[href="#hv"],nav a[href="#lo-trinh"]{display:none}body{padding-bottom:72px}}
+
+@media (max-width:900px){
+ .msgs,.sheets{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .social .th,.social .tk,.social .ig,.social .fb{grid-column:1/-1;grid-row:auto}
+ .hero,.promise,.proof .wrap,.lesson .wrap,.app .shots,.sched,.mock .wrap,.visit,.sponsor figure{grid-template-columns:minmax(0,1fr)}
+ .facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .levels{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fees,.calc{grid-template-columns:minmax(0,1fr)}.calc .res{text-align:left}
+}
+@media (max-width:600px){
+ .perks,.levels,.facts .wrap{grid-template-columns:minmax(0,1fr)}
+ .facts .wrap{gap:12px}
+ .path li{grid-template-columns:40px minmax(0,1fr)}
+ .path li .g{grid-column:2;justify-self:start}
+ .week{gap:4px;padding:8px}.day{min-height:120px;padding-inline:2px}.day .slot{font-size:.7rem}
+ .cards{grid-template-columns:minmax(0,1fr)}
+ .hero .logo{width:min(72%,260px)}
+ .sky .hide-s{display:none}
+ .visit dl{grid-template-columns:minmax(0,1fr);gap:4px}.visit dd{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.mallow,.candy,.digger img,.digger .hoe{animation:none!important}.cloud{animation-duration:8s!important;--dx:0px!important;--dy:-8px!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs>
+  <radialGradient id="puff" cx="38%" cy="32%" r="72%"><stop offset=".5" style="stop-color:var(--puff-hi)"/><stop offset="1" style="stop-color:var(--puff-lo)"/></radialGradient>
+  <filter id="fluff" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <linearGradient id="grassg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--grass)"/><stop offset="1" style="stop-color:var(--grass-d)"/></linearGradient>
+  <filter id="turf" x="-2%" y="-20%" width="104%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".6 .18" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".9 .3" numOctaves="2" seed="8" result="t"/><feDiffuseLighting in="t" surfaceScale="2.4" style="lighting-color:var(--puff-hi)" result="l"><feDistantLight azimuth="235" elevation="55"/></feDiffuseLighting><feComposite in="l" in2="d" operator="in" result="tex"/><feBlend in="tex" in2="d" mode="multiply"/></filter>
+  <symbol id="cloud" viewBox="0 0 240 170"><g filter="url(#fluff)" fill="url(#puff)"><circle cx="48" cy="120" r="34"/><circle cx="78" cy="96" r="46"/><circle cx="196" cy="118" r="36"/><circle cx="166" cy="92" r="46"/><circle cx="120" cy="70" r="54"/><circle cx="104" cy="124" r="40"/><circle cx="150" cy="126" r="40"/></g></symbol>
+ </defs>
+</svg>
+<div class="sky" aria-hidden="true">
+ <svg class="cloud far" viewBox="0 0 240 170" style="left:3%;top:12%;width:200px;--t:12s;--dx:24px"><use href="#cloud"/></svg>
+ <svg class="cloud" viewBox="0 0 240 170" style="right:7%;top:6%;width:280px;--t:10s;--dx:-20px"><use href="#cloud"/></svg>
+ <svg class="cloud far hide-s" viewBox="0 0 240 170" style="left:36%;top:58%;width:170px;--t:13s"><use href="#cloud"/></svg>
+ <svg class="cloud near hide-s" viewBox="0 0 240 170" style="right:-5%;top:66%;width:300px;--t:9s;--dy:-28px"><use href="#cloud"/></svg>
+ <svg class="cloud" viewBox="0 0 240 170" style="left:-6%;top:40%;width:230px;--t:11s;--dx:30px"><use href="#cloud"/></svg>
+ <i class="mallow" style="right:15%;top:30%;--s:60px;--t:10s"></i>
+ <i class="mallow blur" style="left:8%;top:76%;--s:76px;--t:12s;--r0:20deg;--r1:-8deg"></i>
+ <i class="mallow hide-s" style="left:47%;top:5%;--s:44px;--t:9s"></i>
+ <i class="mallow hide-s" style="right:31%;top:86%;--s:52px;--t:11s;--r0:8deg;--r1:-16deg"></i>
+ <i class="candy" style="left:22%;top:30%;--s:18px;--c:var(--powder)"></i>
+ <i class="candy" style="right:24%;top:20%;--s:14px;--c:var(--peach);--t:6s"></i>
+ <i class="candy hide-s" style="left:60%;top:42%;--s:16px;--c:var(--pist);--t:8s"></i>
+ <i class="candy" style="right:9%;top:52%;--s:20px;--c:var(--cherub);--t:7s"></i>
+ <i class="candy hide-s" style="left:14%;top:60%;--s:12px;--c:var(--butter);--t:9s"></i>
+</div>
+<div class="top">
+ <div class="wrap">
+  <header>
+   <a class="brand" href="#top" rel="home" id="top"><img src="img/logo-vuong.png" alt="" width="44" height="44">PLAY TOEIC</a>
+   <nav aria-label="Mục chính">
+    <a href="#cam-ket">Cam kết</a>
+    <a href="#hv">Học viên</a>
+    <a href="#hoc-phi">Học phí</a>
+    <a href="#lich-hoc">Lịch học</a>
+    <a href="#lo-trinh">Lộ trình</a>
+    <a href="#dia-chi">Địa chỉ</a>
+    <a class="keep" data-note="trialNoteTop" href="https://ig.me/m/playtoeic">Học thử</a>
+   </nav>
+  </header>
+
+  <div class="hero">
+   <div>
+    <img class="logo" src="img/logo.png" width="1536" height="1024" alt="Logo PLAY TOEIC: con cáo đeo kính đọc sách, chữ PLAYTOEIC kiểu pixel màu hồng">
+    <h1>Luyện TOEIC 4 tháng, ký cam kết đầu ra 800+</h1>
+    <p>TOEIC Nghe và Đọc, lớp nhỏ ở Chùa Láng, học trực tiếp hoặc online. Học thử 1 buổi miễn phí rồi hẵng quyết.</p>
+    <div class="cta">
+     <a class="btn" data-note="trialNoteTop" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
+     <a class="btn ghost" href="#hoc-phi">Xem học phí</a>
+    </div>
+    <p class="note" id="trialNoteTop" aria-live="polite"></p>
+   </div>
+
+   <div class="ride"><svg class="cloud" viewBox="0 0 240 170" aria-hidden="true"><use href="#cloud"/></svg>
+   <div class="track" role="group" aria-label="Lộ trình khóa học">
+    <div class="frame" aria-live="polite">
+     <div class="n big" id="tn">1</div>
+     <div class="ph" id="tp"></div>
+     <p class="tt" id="tt"></p>
+     <div class="goal" id="tg"></div>
+    </div>
+    <div class="bar" aria-hidden="true">
+     <i class="k1" style="width:48.1%"></i><i class="k2" style="width:38.9%"></i><i class="k3" style="width:13%"></i>
+    </div>
+    <div class="legend">
+     <span class="k1">26 buổi nền tảng</span>
+     <span class="k2">21 buổi luyện đề</span>
+     <span class="k3">7 buổi thi thử</span>
+    </div>
+    <div class="seek">
+     <button type="button" id="play" aria-label="Tự chạy lộ trình"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.5v13l11-6.5z"/></svg></button>
+     <div>
+      <label for="step">Kéo để xem từng chặng</label>
+      <input type="range" id="step" min="1" max="10" value="1" step="1">
+      <div class="ticks" aria-hidden="true"><span>Bắt đầu</span><span>300+</span><span>650+</span><span>800+</span><span>Thi thử</span></div>
+     </div>
+    </div>
+   </div></div>
+  </div>
+ </div>
+ <svg class="hill" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 280V178C260 150 520 170 820 104C1080 48 1280 30 1460 14V280Z" fill="url(#grassg)" filter="url(#turf)"/></svg>
+</div><div class="facts">
+ <div class="wrap">
+  <div class="f"><b class="big">54 buổi</b><span>4 tháng: 47 buổi học, 7 buổi thi thử</span></div>
+  <div class="f"><b class="big">3 buổi/tuần</b><span>Thứ 2-4-6 hoặc 3-5-7, 120 phút không nghỉ</span></div>
+  <div class="f"><b class="big">7-12 bạn</b><span>Sáng, chiều 7-10 bạn; tối 9-12 bạn. Online cũng vậy</span></div>
+  <div class="f"><b class="big">Từ 425K/tháng</b><span>Khóa 4 tháng, giá ưu đãi đến hết 31/12</span></div>
+ </div>
+</div>
+
+<section class="wrap promise" id="cam-ket" aria-labelledby="ck">
+ <div>
+  <h2 id="ck">Cam kết đầu ra đúng năng lực của bạn, cao nhất trong khả năng của bạn</h2>
+  <p class="lead">Nhận bản cam kết ngay khi đóng học phí. <b>Không đạt thì học lại miễn phí 1 khóa.</b></p>
+  <div class="marks" aria-label="Các mốc cam kết"><span>450+</span><span>500+</span><span>550+</span><span>600+</span><span>650+</span><span>700+</span><span>750+</span><span>800+</span><span>850+</span></div>
+  <p class="note" >Điều kiện duy nhất: không nghỉ quá 5 buổi. Lỡ thiếu bài tập thì cứ bù trong vòng 7 ngày (đã thấy chỗ nào dễ tính thế này chưa nè?)</p>
+  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdYvm8jb06njY41duq-P2kEaajg68RY6Uf0Yntm-kBDm6-2sg/viewform">Tự test trình độ 35 câu</a>
+ </div>
+ <ol class="steps">
+  <li><div><h3>Chưa rõ trình độ? Làm thử 35 câu</h3><p>Miễn phí, làm online trên điện thoại. Bài này chỉ để bạn tự xem mình đang ở đâu, không quyết định gì cả.</p></div></li>
+  <li><div><h3>Học thử rồi chọn lớp</h3><p>Bạn học thử 1 buổi, online hoặc trực tiếp, rồi chúng mình xếp lịch. Ưng thì bạn đóng học phí.</p></div></li>
+  <li><div><h3>Nhận cam kết và tài khoản app</h3><p>Đăng ký xong là cầm ngay bản cam kết nóng hổi trên tay. Truy cập app luôn để ôn từ vựng, nghe, đề trước khi khóa học chính thức bắt đầu.</p></div></li>
+ </ol>
+</section>
+
+<section class="proof" aria-labelledby="pd">
+ <div class="wrap">
+  <div>
+   <div class="score big">975<small>/990</small></div>
+   <h2 id="pd">Giáo viên 975 điểm, phiếu điểm học viên dán kín cả bảng</h2>
+   <figure class="teach"><img src="img/that-giao-vien.jpg" width="1080" height="1080" loading="lazy" alt="Cô giáo PLAY TOEIC cầm Sách bài tập PLAYTOEIC, chỉ vào bảng phiếu điểm học viên ở trung tâm"><figcaption>Cô giáo bên bảng phiếu điểm ở trung tâm</figcaption></figure>
+   <p>Giáo viên 975/990 từ tháng 9/2025, hơn 3 năm dạy TOEIC. Điểm học viên đã đạt:</p>
+   <div class="list" aria-label="Điểm học viên"><span>970</span><span>870</span><span>865</span><span>840</span><span>820</span><span>815</span><span>780</span><span>750</span><span>740</span><span>730</span><span>725</span></div>
+   <p>Xem thêm feedback và phiếu điểm ở mục tin nổi bật trên <a href="https://www.instagram.com/playtoeic/">Instagram</a>, <a href="https://www.facebook.com/playtoeic/">Facebook</a> và <a href="https://www.tiktok.com/@playtoeic">TikTok</a>.</p>
+  </div>
+  <div class="cards">
+   <figure><img src="img/diem-870.webp" width="1080" height="1350" loading="lazy" alt="Phiếu điểm TOEIC 870 của học viên Hà Vi: Listening 440, Reading 430, thi ngày 20/11"><figcaption><b>Hà Vi, 870</b>L 440, R 430, thi 20/11</figcaption></figure>
+   <figure><img src="img/diem-725.webp" width="1080" height="1350" loading="lazy" alt="Phiếu điểm TOEIC 725 của học viên Thùy Linh: Listening 385, Reading 340, thi ngày 31/10"><figcaption><b>Thùy Linh, 725</b>L 385, R 340, thi 31/10</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="social" aria-labelledby="mxh">
+ <div class="wrap">
+  <h2 id="mxh">Hơn 1.300 lượt theo dõi trên 4 kênh</h2>
+  <p class="note" style="margin-top:10px">Chụp từ các trang của PLAY TOEIC ngày 20/12/2026. Bấm vào ảnh để mở trang.</p>
+  <div class="grid">
+   <figure class="th"><a href="https://www.threads.com/@playtoeic/post/DQyEzywkixG"><img src="img/mxh-threads.jpg" width="1920" height="1251" loading="lazy" alt="Bài Threads của playtoeic ngày 08/11/2025: Top 10 bức tranh ám ảnh nhất TOEIC Part 1 và từ vựng đi kèm, 478 lượt thích, 76 lượt đăng lại, 94 lượt chia sẻ"></a><figcaption><b>478</b>lượt thích cho bài từ vựng Part 1 trên Threads, 16,7K lượt xem</figcaption></figure>
+   <figure class="tk"><a href="https://www.tiktok.com/@playtoeic"><img src="img/mxh-tiktok.jpg" width="1160" height="220" loading="lazy" alt="Trang TikTok PLAY TOEIC: 584 follower, 4278 lượt thích"></a><figcaption><b>584</b>follower và 4.278 lượt thích trên TikTok</figcaption></figure>
+   <figure class="ig"><a href="https://www.instagram.com/playtoeic/"><img src="img/mxh-ig.jpg" width="2440" height="660" loading="lazy" alt="Trang Instagram playtoeic: 131 người theo dõi, giáo viên 975/990, ký cam kết đầu ra 800+ bằng văn bản"></a><figcaption><b>131</b>người theo dõi Instagram, nơi đăng phiếu điểm và feedback</figcaption></figure>
+   <figure class="fb"><a href="https://www.facebook.com/playtoeic/"><img src="img/mxh-fb.jpg" width="2700" height="1320" loading="lazy" alt="Trang Facebook PLAY TOEIC - Chùa Láng Hà Nội, 180 người theo dõi, ảnh bìa học viên đạt 800+ với các điểm 970, 870, 865, 840, 820"></a><figcaption><b>180</b>người theo dõi trang Facebook</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="voices" aria-labelledby="hv">
+ <div class="wrap">
+  <h2 id="hv">Học viên nhắn gì sau khi thi</h2>
+  <p class="note" style="margin-top:10px">Chụp từ tin nhắn học viên gửi chúng mình. Phiếu điểm đã che ngày sinh, số định danh và ảnh.</p>
+  <div class="msgs">
+   <figure><span class="stk" aria-hidden="true">vượt aim</span><img src="img/fb-750.jpg" width="1170" height="910" loading="lazy" alt="Tin nhắn học viên Duy Lê: thi được 750, từ quên hết kiến thức đến vượt aim, học để promote"><figcaption>750 điểm, “từ quên hết kiến thức đến vượt aim”</figcaption></figure>
+   <figure><span class="stk" aria-hidden="true">hơn aim 130</span><img src="img/fb-730.jpg" width="1170" height="1298" loading="lazy" alt="Tin nhắn học viên Ngọc: bỏ tiếng Anh lâu, chỉ dám đặt aim 600, được 730"><figcaption>Đặt aim 600, thi được 730</figcaption></figure>
+   <figure><span class="stk" aria-hidden="true">hiểu bài</span><img src="img/fb-tu-dau.jpg" width="984" height="735" loading="lazy" alt="Tin nhắn học viên: từ một người không biết gì tiếng Anh đến đọc hiểu được bài ngắn và giải thích được vì sao chọn đáp án đúng"><figcaption>Từ không biết gì đến tự giải thích được đáp án</figcaption></figure>
+   <figure><span class="stk" aria-hidden="true">chốt đơn</span><img src="img/fb-hoc-thu.jpg" width="1150" height="490" loading="lazy" alt="Tin nhắn bạn học thử: bài giảng dễ hiểu, quyết định đăng ký học luôn"><figcaption>Học thử xong đăng ký luôn</figcaption></figure>
+  </div>
+  <div class="sheets">
+   <figure><span class="stk" aria-hidden="true">970!</span><img src="img/pd-780-970-840.jpg" width="1414" height="2000" loading="lazy" alt="Ba phiếu điểm TOEIC: Tran Van Hoang 780, Dinh Nguyen Diem Trinh 970, Nguyen Minh Viet 840; ảnh và ngày sinh đã che"><figcaption>780, 970 và 840</figcaption></figure>
+   <figure><img src="img/pd-815-740-820.jpg" width="1414" height="2000" loading="lazy" alt="Ba phiếu điểm TOEIC: Nguyen Minh Hoa 815, Nguyen Thao Van 740, Hoang Trong Hiep 820; ảnh và ngày sinh đã che"><figcaption>815, 740 và 820</figcaption></figure>
+   <figure class="w"><img src="img/pd-730.jpg" width="2390" height="1250" loading="lazy" alt="Phiếu điểm TOEIC Nguyen Hong Ngoc 730, Listening 380, Reading 350; ảnh, số CCCD và ngày sinh đã che"><figcaption>730: Listening 380, Reading 350</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="lesson" aria-labelledby="bh">
+ <div class="wrap">
+  <div>
+   <h2 id="bh">120 phút = 2 tiếng giáo viên sát sao, sửa từng bạn</h2>
+   <div class="clock" role="img" aria-label="Mỗi ngày cày cuốc 2 tiếng, 1 tuần 6 tiếng">
+    <div class="run"><span>Mỗi ngày cày cuốc 2 tiếng, 1 tuần 6 tiếng</span></div>
+    <div class="mins" aria-hidden="true"><span>0'</span><span>30'</span><span>60'</span><span>90'</span><span>120'</span></div>
+   </div>
+   <p class="note" style="margin-top:12px">Lớp chỉ 7-12 bạn nên bài của ai cũng được xem và sửa ngay tại lớp.</p>
+   <div class="digger" aria-hidden="true"><img src="img/logo-vuong.png" alt="" width="84" height="84"><svg class="hoe" viewBox="0 0 60 90"><rect class="shaft" x="27" y="10" width="6" height="78" rx="3"/><path class="blade" d="M26 6v14L52 40 58 28z"/></svg><span>Cày cuốc nè!</span></div>
+   <figure class="real"><img src="img/that-lop-hoc.jpg" width="1080" height="1080" loading="lazy" alt="Lớp học ở PLAY TOEIC chụp từ phía sau: các bạn làm bài, màn chiếu chữ PLAYTOEIC"><figcaption>Lớp học ở Chùa Láng</figcaption></figure>
+  </div>
+  <div class="perks">
+   <div><h3>Kèm 1-1 mọi buổi tối</h3><p>Giáo viên kèm riêng tất cả các tối trong tuần, miễn phí. Mất gốc hay ở nhà khó tập trung thì cứ qua lớp với chúng mình.</p></div>
+   <div><h3>App học TOEIC riêng</h3><p>Bài tập nằm hết trên app, từ vựng được gặp lại nhiều lần theo nhiều kiểu.</p></div>
+   <div><h3>Lỡ buổi vẫn học lại được</h3><p>Buổi nào cũng có record, xem lại trong 10 ngày.</p></div>
+   <div><h3>Phòng học riêng</h3><p>Tivi 75 inch, loa trần, bàn ghế riêng từng bạn, có chỗ để xe.</p></div>
+   <figure class="real"><img src="img/that-phong-1.jpg" width="1169" height="1537" loading="lazy" alt="Phòng học PLAY TOEIC: tivi lớn trên tường, bàn gấp đen, ghế riêng từng bạn, rèm xám"><figcaption>Phòng học ở trung tâm</figcaption></figure>
+   <figure class="real"><img src="img/that-phong-2.jpg" width="1169" height="1702" loading="lazy" alt="Một phòng học khác của PLAY TOEIC: sàn gỗ, tivi treo tường, bàn ghế gấp đen"><figcaption>Một phòng học khác, sàn gỗ</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="wrap app" id="app" aria-labelledby="ap">
+ <h2 id="ap">App luyện TOEIC của riêng PLAY</h2>
+ <p class="lede">Về nhà vẫn có bài để làm: 11 dạng luyện, 20 đề thi thử, mở trên điện thoại hay laptop đều được.</p>
+ <div class="shots">
+  <figure class="s1"><img src="img/app-bai-tap.jpg" width="1519" height="725" loading="lazy" alt="Màn hình chính app PLAY TOEIC: 11 ô dạng bài gồm điền khuyết, luyện nghe, luyện đọc, ngữ pháp, từ vựng, thi thử"><figcaption>Điền khuyết 31 bài, nghe 60 bài, đọc 60 bài, ngữ pháp 28 bài, từ vựng 128 bài, thi thử 20 đề.</figcaption></figure>
+  <figure class="s2"><img src="img/app-tu-vung.jpg" width="699" height="962" loading="lazy" alt="Game 150 cặp từ chai mặt trong app: nối cặp từ đồng nghĩa như itinerary với travel schedule"><figcaption>Game 150 cặp từ “chai mặt”: nối cặp, trắc nghiệm, lật thẻ, điền khuyết.</figcaption></figure>
+  <figure class="s3"><img src="img/app-luyen-nghe.jpg" width="1372" height="869" loading="lazy" alt="Bài luyện nghe Part 3 trong app: nghe lượt 1, chốt đáp án rồi nghe lượt 2"><figcaption>Luyện nghe theo lượt: tự làm trước, chốt đáp án rồi nghe lại để soát.</figcaption></figure>
+ </div>
+ <p class="note">Đăng ký khóa học là có tài khoản app. Học xong khóa vẫn dùng app để ôn trước ngày thi.</p>
+</section>
+
+<section class="wrap" id="hoc-phi" aria-labelledby="hp">
+ <div class="fees-head">
+  <h2 id="hp">Học phí trọn khóa 54 buổi</h2>
+  <p class="note">Đã gồm tài liệu, app, record, 7 buổi thi thử. Không phát sinh.</p>
+ </div>
+ <div class="fees">
+  <div class="fee"><h3>Học trực tiếp</h3><div class="p big">3tr <small><s>4tr</s></small></div><div class="per">≈ 56K / buổi</div></div>
+  <div class="fee"><h3>Học online</h3><div class="p big">2,5tr <small><s>3,5tr</s></small></div><div class="per">≈ 46K / buổi</div></div>
+  <div class="fee hot"><h3>Tính ra mỗi tháng</h3><div class="p big">625K <small>/ tháng</small></div><div class="per">Học online, đi 1 mình. Rủ bạn đi cùng thì thấp nhất 425K/tháng</div></div>
+ </div>
+ <div class="calc" aria-labelledby="rh">
+  <div>
+   <h3 id="rh">Đi từ 3 người, mỗi bạn giảm 100K nhân số người</h3>
+   <div class="opts">
+    <div class="chips" role="radiogroup" aria-label="Hình thức học">
+     <label><input type="radio" name="pl" id="pl-off" value="3000" checked><span>Trực tiếp</span></label>
+     <label><input type="radio" name="pl" id="pl-on" value="2500"><span>Online</span></label>
+    </div>
+    <div class="chips" role="radiogroup" aria-label="Số người đi cùng">
+     <label><input type="radio" name="np" id="np1" value="1" checked><span>1-2 người</span></label>
+     <label><input type="radio" name="np" id="np3" value="3"><span>3 người</span></label>
+     <label><input type="radio" name="np" id="np4" value="4"><span>4</span></label>
+     <label><input type="radio" name="np" id="np5" value="5"><span>5</span></label>
+     <label><input type="radio" name="np" id="np6" value="6"><span>6</span></label>
+     <label><input type="radio" name="np" id="np7" value="7"><span>7</span></label>
+     <label><input type="radio" name="np" id="np8" value="8"><span>8+</span></label>
+    </div>
+   </div>
+  </div>
+  <div class="res" aria-live="polite"><b class="big" id="fee">3.000K</b><span id="feeNote">mỗi bạn, trọn khóa</span></div>
+ </div>
+ <p class="note promo">Giá ưu đãi khi đăng ký đến hết 31/12/2026, đã giảm 1 triệu so với giá gốc (4tr trực tiếp, 3,5tr online). Nhóm giảm tối đa 800K mỗi bạn.</p>
+ <ul class="terms">
+  <li>Thưởng nóng ngay sau khi thi xong: 800+ thưởng 100K, 900+ thưởng 200K, 950+ thưởng 300K</li>
+ </ul>
+</section>
+
+<section class="wrap sched" id="lich-hoc" aria-labelledby="lh">
+ <div class="pick">
+  <h2 id="lh">Chọn giờ học của bạn</h2>
+  <fieldset>
+   <legend>Ngày học <small>(chọn được nhiều)</small></legend>
+   <div class="chips">
+    <label><input type="checkbox" name="d" id="d246" value="246" checked><span>Thứ 2-4-6</span></label>
+    <label><input type="checkbox" name="d" id="d357" value="357"><span>Thứ 3-5-7</span></label>
+   </div>
+  </fieldset>
+  <fieldset>
+   <legend>Khung giờ <small>(chọn được nhiều)</small></legend>
+   <div class="chips">
+    <label><input type="checkbox" name="h" id="h9" value="9h-11h" checked><span>9h-11h</span></label>
+    <label><input type="checkbox" name="h" id="h14" value="14h-16h"><span>14h-16h</span></label>
+    <label><input type="checkbox" name="h" id="h18" value="18h-20h"><span>18h-20h</span></label>
+    <label><input type="checkbox" name="h" id="h20" value="20h15-22h15"><span>20h15-22h15</span></label>
+   </div>
+  </fieldset>
+  <a class="btn" id="ask" href="https://ig.me/m/playtoeic">Tư vấn khung giờ này</a>
+  <p class="note" id="askNote" aria-live="polite"></p>
+  <p class="note">Có ca tối cho người đi làm. Chúng mình sẽ xếp lịch học thử theo các khung giờ bạn chọn. Nghỉ Tết, lễ theo lịch Nhà nước.</p>
+ </div>
+ <div>
+  <div class="week" id="week" aria-hidden="true"></div>
+  <p class="out" id="out" aria-live="polite"></p>
+ </div>
+</section>
+
+<section class="wrap path" id="lo-trinh" aria-labelledby="lt">
+ <h2 id="lt">Lộ trình 3 trong 1</h2>
+ <ol id="list"></ol>
+</section>
+
+<section class="mock" aria-labelledby="tt2">
+ <div class="wrap">
+  <div>
+   <div class="price big">40K <small>/ lượt</small></div>
+   <h2 id="tt2">Thi thử TOEIC mỗi Chủ nhật, ai cũng đăng ký được</h2>
+   <p class="free">Dành cho thí sinh tự do: dù không học cùng chúng tớ, bạn vẫn có thể thi thử chỉ với 40K.</p>
+   <figure class="real"><img src="img/that-lam-bai.jpg" width="1254" height="1254" loading="lazy" alt="Hai học viên ngồi làm bài trên giấy ở trung tâm, chụp từ phía sau"><figcaption>Học viên làm bài ở trung tâm</figcaption></figure>
+  </div>
+  <dl>
+   <dt>Giờ thi</dt><dd>8h30-11h30 và 14h-17h Chủ nhật</dd>
+   <dt>Như thi thật</dt><dd>Đủ 200 câu, 120 phút liền, không giấy nháp, loa phòng thi, có giám thị</dd>
+   <dt>Trong 3 tiếng</dt><dd>Chơi vocab game rồi thi thử. Tự mang laptop, chỉ thi trực tiếp</dd>
+   <dt>Kết quả</dt><dd>Có bảng điểm ngay sau khi thi</dd>
+   <dt>Gửi xe</dt><dd>Miễn phí</dd>
+  </dl>
+ </div>
+</section>
+
+<section class="level" aria-labelledby="td">
+ <div class="wrap">
+  <h2 id="td">Bắt đầu từ đâu cũng được</h2>
+  <div class="levels">
+   <div><h3>Mất gốc</h3><p>Từng được 3-4 điểm môn tiếng Anh.</p></div>
+   <div><h3>Cơ bản</h3><p>Từng được 5-7 điểm môn tiếng Anh.</p></div>
+   <div><h3>Khá</h3><p>Từng được 8-10 điểm môn tiếng Anh.</p></div>
+   <div><h3>Chưa rõ trình độ</h3><p>Làm bài test 35 câu online, miễn phí.</p></div>
+  </div>
+  <p class="note">Khóa học bắt đầu bằng việc học lại 12 thì, nên người mất gốc vẫn theo được từ buổi đầu. Khóa của chúng mình là TOEIC LR (Nghe và Đọc) nha.</p>
+ </div>
+</section>
+
+<section class="wrap sponsor" aria-labelledby="ef">
+ <figure>
+  <img src="img/tai-tro.webp" width="1536" height="1023" loading="lazy" alt="Sân khấu vinh danh nhà tài trợ đồng hành tại Chung kết The E-Face 2026, Học viện Ngoại giao">
+  <figcaption>
+   <h2 id="ef">Nhà tài trợ Đồng của The E-Face 2026</h2>
+   <p>PLAY TOEIC đồng hành cùng sinh viên Học viện Ngoại giao từ vòng Bán kết tới đêm Chung kết “AscensioN - I Choose”.</p>
+  </figcaption>
+ </figure>
+</section>
+
+<div class="meadow">
+ <svg class="crest" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 140V64C240 14 480 92 760 52C1040 12 1240 72 1460 30V140Z" fill="url(#grassg)" filter="url(#turf)"/></svg>
+ <svg class="rest" viewBox="0 0 240 170" aria-hidden="true" style="left:4%;top:-24px;width:120px"><use href="#cloud"/></svg>
+ <svg class="rest" viewBox="0 0 240 170" aria-hidden="true" style="right:10%;top:-60px;width:150px"><use href="#cloud"/></svg>
+<section class="wrap visit" id="dia-chi" aria-labelledby="dc">
+ <div>
+  <h2 id="dc">Chúng mình ở đây nè</h2>
+  <p class="addr">Số 66 ngách 23 ngõ 82 Chùa Láng, Đống Đa, Hà Nội</p>
+  <p class="note" style="margin-top:8px">Gần Học viện Ngoại giao, ĐH Ngoại thương, ĐH Giao thông Vận tải, ĐH Luật Hà Nội, Học viện Phụ nữ Việt Nam, Học viện Báo chí và Tuyên truyền, ĐH Văn hóa Hà Nội. Trên Google Maps, tìm <a href="https://www.google.com/maps/search/Playtoeic">Playtoeic</a> là thấy chúng tớ ngay nha.</p>
+  <figure class="real"><img src="img/that-mat-tien.jpg" width="924" height="1640" loading="lazy" alt="Mặt tiền PLAY TOEIC ban ngày: biển PLAY TOEIC trắng, cửa gỗ mở"><figcaption>Mặt tiền số 66/23/82 Chùa Láng</figcaption></figure>
+  <div class="cta">
+   <a class="btn" id="trial" data-note="trialNote" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
+  </div>
+  <p class="note" id="trialNote" aria-live="polite"></p>
+ </div>
+ <dl>
+  <dt>Mở cửa</dt><dd>9h-22h, thứ 2 đến thứ 7</dd>
+  <dt>Instagram</dt><dd><a href="https://www.instagram.com/playtoeic/">@playtoeic</a></dd>
+  <dt>Facebook</dt><dd><a href="https://www.facebook.com/playtoeic/">PLAY TOEIC, Chùa Láng Hà Nội</a></dd>
+  <dt>TikTok</dt><dd><a href="https://www.tiktok.com/@playtoeic">@playtoeic</a>, từ vựng TOEIC theo chủ đề</dd>
+  <dt>Tư vấn</dt><dd>Nhắn Instagram hoặc Messenger, để lại số điện thoại; chúng mình sẽ gọi hoặc nhắn Zalo cho bạn nha</dd>
+ </dl>
+</section>
+
+<footer>
+ <div class="wrap"><span>PLAY TOEIC, lò luyện chứng chỉ tiếng Anh đầu ra cho sinh viên và dân văn phòng</span><span>Học thử 1 buổi miễn phí</span></div>
+</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+<script>
+{
+ // Motion is optional: if GSAP fails to load, M stays null and the page is fully static and readable.
+ const G=window.gsap;
+ let M=null;
+ const $=id=>document.getElementById(id);
+
+ const steps=[
+  {s:1,t:"12 thì, câu chủ động và bị động",g:"Mục tiêu 300+"},
+  {s:1,t:"Nghe Part 1, kèm mẹo"},
+  {s:1,t:"Đại từ"},
+  {s:1,t:"Nghe Part 2, kèm mẹo"},
+  {s:1,t:"Từ vựng theo từng buổi, chỉnh phát âm"},
+  {s:1,t:"Loại từ và so sánh",g:"Mục tiêu 650+"},
+  {s:1,t:"Nghe Part 3 và Part 4, kèm mẹo"},
+  {s:1,t:"Giới từ, liên từ, trạng từ liên kết",g:"Mục tiêu 800+"},
+  {s:1,t:"Làm quen đề Part 5, 6, 7"},
+  {s:2,t:"Chữa đề 3 buổi/tuần, thi thử đủ 200 câu trong 120 phút",g:"7 buổi thi thử"}
+ ];
+ const stage={1:"Giai đoạn 1: Ngữ pháp nền và nghe (26 buổi)",2:"Giai đoạn 2: Luyện đề và thi thử (21 + 7 buổi)"};
+ const r=$("step");
+ let cur=0;
+ const show=i=>{
+  const x=steps[i-1],dir=i>=cur?1:-1;cur=i;
+  $("tn").textContent=i;$("tp").textContent=stage[x.s];$("tt").textContent=x.t;$("tg").textContent=x.g||"";
+  r.setAttribute("aria-valuetext",i+". "+x.t);
+  if(M)M.step(dir,!!x.g);
+ };
+ r.addEventListener("input",()=>show(+r.value));
+ show(1);
+
+ let timer=0;
+ const stop=()=>{clearInterval(timer);timer=0;$("play").innerHTML='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.5v13l11-6.5z"/></svg>';$("play").setAttribute("aria-label","Tự chạy lộ trình")};
+ $("play").addEventListener("click",()=>{
+  if(timer)return stop();
+  if(+r.value>=10)r.value=1;
+  show(+r.value);
+  $("play").innerHTML='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h4v14H5zM11 3h4v14h-4z"/></svg>';$("play").setAttribute("aria-label","Dừng");
+  timer=setInterval(()=>{if(+r.value>=10)return stop();r.value=+r.value+1;show(+r.value)},1600);
+ });
+ r.addEventListener("pointerdown",stop);
+
+ let html="",last=0;
+ steps.forEach((x,i)=>{
+  if(x.s!==last){html+=`<li class="stage"><h3>${stage[x.s]}</h3></li>`;last=x.s}
+  html+=`<li><span class="i">${i+1}</span><span class="t">${x.t}</span>${x.g?`<span class="g">${x.g}</span>`:""}</li>`;
+ });
+ $("list").innerHTML=html;
+
+ // group price: N people → N×100K off each (8+ capped at 800K), per the December offer
+ const fmt=k=>k.toLocaleString("vi-VN")+"K";
+ const price=()=>{
+  const base=+document.querySelector("input[name=pl]:checked").value;
+  const n=+document.querySelector("input[name=np]:checked").value;
+  const off=n>=3?Math.min(n,8)*100:0, v=base-off;
+  $("feeNote").textContent=off?`mỗi bạn, đã giảm ${off}K`:"mỗi bạn, trọn khóa";
+  if(M)M.count($("fee"),v,fmt);else $("fee").textContent=fmt(v);
+ };
+ document.querySelectorAll(".calc input").forEach(e=>e.addEventListener("change",price));
+
+ const names=["T2","T3","T4","T5","T6","T7","CN"];
+ const draw=()=>{
+  const val=n=>[...document.querySelectorAll(`input[name=${n}]:checked`)].map(e=>e.value);
+  const ds=val("d"),hs=val("h");
+  const on=ds.flatMap(d=>d==="246"?[0,2,4]:[1,3,5]);
+  $("week").innerHTML=names.map((n,i)=>`<div class="day${i===6?" sun":""}"><b>${n}</b>${on.includes(i)?hs.map(h=>`<div class="slot">${h}</div>`).join(""):""}${i===6?`<div class="slot">Thi thử</div>`:""}</div>`).join("");
+  $("out").innerHTML=!ds.length||!hs.length?`Chọn ít nhất một ngày học và một khung giờ.`
+   :`Bạn học được <b>thứ ${ds.map(d=>d.split("").join("-")).join(" hoặc ")}</b>, ca <b>${hs.join(", ")}</b>. Bấm “Tư vấn khung giờ này” để nhắn Instagram, lịch này được chép sẵn để bạn dán vào tin nhắn. Giai đoạn luyện đề có thêm buổi thi thử Chủ nhật.`;
+  if(M)M.week();
+ };
+ document.querySelectorAll(".pick input").forEach(e=>e.addEventListener("change",draw));
+ draw();
+ document.querySelectorAll("[data-note]").forEach(a=>a.addEventListener("click",()=>{
+  const msg="Chào PLAY TOEIC, mình muốn đăng ký học thử.",show=t=>{$(a.dataset.note).textContent=t};
+  try{navigator.clipboard.writeText(msg).then(()=>show("Đã chép câu “đăng ký học thử”, dán vào ô chat Instagram là chúng mình trả lời ngay."),()=>show("Nhắn: "+msg))}catch(e){show("Nhắn: "+msg)}
+ }));
+ // IG links cannot carry text, so the chosen schedule goes to the clipboard on the same click
+ $("ask").addEventListener("click",()=>{
+  const val=n=>[...document.querySelectorAll(`input[name=${n}]:checked`)].map(e=>e.value);
+  const ds=val("d"),hs=val("h");
+  const msg=ds.length&&hs.length?`Chào PLAY TOEIC, mình muốn tư vấn lớp học thứ ${ds.map(d=>d.split("").join("-")).join(" hoặc ")}, ca ${hs.join(", ")}.`:"Chào PLAY TOEIC, mình muốn tư vấn lịch học.";
+  const show=t=>{$("askNote").textContent=t};
+  try{navigator.clipboard.writeText(msg).then(()=>show("Đã chép lịch bạn chọn, dán vào ô chat Instagram là gửi được."),()=>show("Nhắn kèm: "+msg))}catch(e){show("Nhắn kèm: "+msg)}
+ });
+
+ if(G&&window.ScrollTrigger){
+  G.registerPlugin(ScrollTrigger);
+  if(window.SplitText)G.registerPlugin(SplitText);
+  const mm=G.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)",()=>{
+   const ease="power3.out";
+   const cnt={};
+   M={
+    step:(dir,goal)=>{
+     G.fromTo("#tn",{yPercent:40*dir,autoAlpha:0},{yPercent:0,autoAlpha:1,duration:.5,ease,overwrite:true});
+     G.fromTo(["#tp","#tt"],{y:16*dir,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease,stagger:.06,overwrite:true});
+     if(goal)G.fromTo("#tg",{scale:.6,autoAlpha:0},{scale:1,autoAlpha:1,duration:.5,ease:"back.out(2)",overwrite:true});
+    },
+    week:()=>G.from("#week .slot",{y:14,scale:.85,autoAlpha:0,duration:.35,ease:"back.out(1.8)",stagger:.05,overwrite:true}),
+    count:(el,v,f)=>{const o=cnt[el.id]||(cnt[el.id]={v:parseInt(el.textContent.replace(/\D/g,""))||v});G.to(o,{v,duration:.6,ease:"power2.out",overwrite:true,onUpdate:()=>{el.textContent=f(Math.round(o.v/10)*10)}})}
+   };
+
+   // opening: logo settles, headline by line, then the roadmap card assembles
+   document.fonts.ready.then(()=>{
+    if(window.SplitText)SplitText.create(".hero h1",{type:"lines",mask:"lines",autoSplit:true,onSplit:s=>G.from(s.lines,{yPercent:105,duration:.9,ease,stagger:.1,delay:.25})});
+   });
+   G.timeline({defaults:{ease}})
+    .from(".hero .logo",{y:24,scale:.96,autoAlpha:0,duration:.9})
+    .from(".hero p, .hero .cta",{y:20,autoAlpha:0,duration:.7,stagger:.12},.55)
+    .from(".track",{y:40,autoAlpha:0,duration:.8},.3)
+    .from(".bar i",{scaleX:0,duration:.9,stagger:.18,ease:"power2.inOut"},.7)
+    .from(".legend span, .seek",{y:10,autoAlpha:0,duration:.5,stagger:.08},1);
+
+   G.from(".facts .f",{y:30,autoAlpha:0,duration:.7,ease,stagger:.1,scrollTrigger:{trigger:".facts",start:"top 85%"}});
+
+   G.from(".steps li",{y:30,autoAlpha:0,duration:.7,ease,stagger:.12,scrollTrigger:{trigger:".steps",start:"top 80%"}});
+
+   // 975 counts up, score sheets lift in
+   const num=document.querySelector(".proof .score").firstChild,o={v:0};
+   num.nodeValue="0";
+   G.to(o,{v:975,duration:1.6,ease:"power2.out",onUpdate:()=>{num.nodeValue=Math.round(o.v)},scrollTrigger:{trigger:".proof",start:"top 70%"}});
+   G.from(".cards figure",{y:60,rotation:(i)=>i?3:-3,autoAlpha:0,duration:.9,ease,stagger:.15,scrollTrigger:{trigger:".cards",start:"top 80%"}});
+
+   G.from(".proof .list span",{y:20,scale:.8,autoAlpha:0,duration:.5,ease:"back.out(2)",stagger:.07,scrollTrigger:{trigger:".proof .list",start:"top 88%"}});
+   G.set(".social figure",{y:60,rotation:(i)=>i%2?2:-2,autoAlpha:0});
+   ScrollTrigger.batch(".social figure",{start:"top 90%",once:true,onEnter:b=>G.to(b,{y:0,rotation:0,autoAlpha:1,duration:.8,ease,stagger:.12})});
+
+   G.from(".run span",{scaleX:.04,ease:"none",scrollTrigger:{trigger:".lesson",start:"top 80%",end:"top 30%",scrub:.6}});
+   G.set(".perks > div",{y:28,autoAlpha:0});
+   ScrollTrigger.batch(".perks > div",{start:"top 88%",once:true,onEnter:b=>G.to(b,{y:0,autoAlpha:1,duration:.6,ease,stagger:.1})});
+
+   G.from(".fee",{y:50,autoAlpha:0,duration:.8,ease,stagger:.12,scrollTrigger:{trigger:".fees",start:"top 85%"}});
+   G.from(".calc",{y:40,autoAlpha:0,duration:.8,ease,scrollTrigger:{trigger:".calc",start:"top 88%"}});
+
+   G.set(".path li",{x:-24,autoAlpha:0});
+   ScrollTrigger.batch(".path li",{start:"top 92%",once:true,onEnter:b=>G.to(b,{x:0,autoAlpha:1,duration:.5,ease,stagger:.07})});
+
+   G.from(".mock .price",{scale:.7,autoAlpha:0,duration:.8,ease:"back.out(1.6)",scrollTrigger:{trigger:".mock",start:"top 75%"}});
+   G.from(".levels div",{y:30,autoAlpha:0,duration:.6,ease,stagger:.1,scrollTrigger:{trigger:".levels",start:"top 85%"}});
+   G.from(".sponsor img",{scale:1.08,autoAlpha:0,duration:1.1,ease,scrollTrigger:{trigger:".sponsor",start:"top 80%"}});
+   G.from(".visit h2, .visit .addr, .visit .cta, .visit dl > *",{y:24,autoAlpha:0,duration:.6,ease,stagger:.05,scrollTrigger:{trigger:".visit",start:"top 80%"}});
+
+   return ()=>{M=null;num.nodeValue="975"};
+  });
+ }
+ price();
+}
+</script>
+</body>
+</html>
