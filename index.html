@@ -313,6 +313,20 @@ nav a.keep:hover{background:var(--cta-h)}
  .visit dl{grid-template-columns:minmax(0,1fr);gap:4px}.visit dd{margin-bottom:12px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.mallow,.candy,.digger img,.digger .hoe{animation:none!important}.cloud{animation-duration:8s!important;--dx:0px!important;--dy:-8px!important}}
+
+
+/* phiếu điểm: 970 nổi bật, còn lại gọn 2 cột */
+.cards figure{position:relative}
+.cards figure.top{grid-column:1/-1}
+.cards figure.top img,.cards figure.w img{aspect-ratio:auto}
+.cards figure.top img{outline:6px solid var(--butter);outline-offset:-1px;box-shadow:0 18px 40px -14px var(--navy)}
+.cards figure.top figcaption b{font-size:1.25rem}
+@media (max-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:900px){nav{gap:2px!important}nav a{padding:12px 6px!important}nav a.keep::before{margin-right:.3em}}
+/* biểu tượng app đích của nút nhắn */
+a[href*="ig.me/"]::before,a[href*="//m.me/"]::before{content:"";width:1.15em;height:1.15em;margin-right:.45em;flex:none;display:inline-block;vertical-align:-.2em;background:currentColor;-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat}
+a[href*="ig.me/"]{--ico:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M7%202h10a5%205%200%200%201%205%205v10a5%205%200%200%201-5%205H7a5%205%200%200%201-5-5V7a5%205%200%200%201%205-5zm0%202a3%203%200%200%200-3%203v10a3%203%200%200%200%203%203h10a3%203%200%200%200%203-3V7a3%203%200%200%200-3-3H7zm5%203.5a4.5%204.5%200%201%201%200%209%204.5%204.5%200%200%201%200-9zm0%202a2.5%202.5%200%201%200%200%205%202.5%202.5%200%200%200%200-5zM17.3%205.5a1.2%201.2%200%201%201%200%202.4%201.2%201.2%200%200%201%200-2.4z%27%2F%3E%3C%2Fsvg%3E")}
+a[href*="//m.me/"]{--ico:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M12%202C6.5%202%202%206.1%202%2011.2c0%202.9%201.4%205.5%203.7%207.2V22l3.4-1.9c.9.3%201.9.4%202.9.4%205.5%200%2010-4.1%2010-9.3S17.5%202%2012%202zm1%2012.4-2.5-2.7-5%202.7%205.5-5.8%202.6%202.7%204.9-2.7-5.5%205.8z%27%2F%3E%3C%2Fsvg%3E")}
 </style>
 </head>
 <body>
@@ -363,8 +377,8 @@ nav a.keep:hover{background:var(--cta-h)}
     <p class="fee-line"><b>Học phí trọn khóa 54 buổi: 3tr trực tiếp, 2,5tr online</b> (ưu đãi đến 31/12). <a href="#hoc-phi">Xem chi tiết</a></p>
     <p>TOEIC Nghe và Đọc, lớp nhỏ ở Chùa Láng, học trực tiếp hoặc online. Học thử 1 buổi miễn phí rồi hẵng quyết.</p>
     <div class="cta">
-     <a class="btn" data-note="trialNoteTop" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
-     <a class="btn ghost" data-note="trialNoteTop" href="https://m.me/playtoeic">Nhắn Messenger</a>
+     <a class="btn" data-note="trialNoteTop" href="https://ig.me/m/playtoeic">Học thử qua Instagram</a>
+     <a class="btn ghost" data-note="trialNoteTop" href="https://m.me/playtoeic">Nhắn qua Messenger</a>
     </div>
     <p class="note" id="trialNoteTop" aria-live="polite"></p>
    </div>
@@ -457,8 +471,8 @@ nav a.keep:hover{background:var(--cta-h)}
   <li>Thưởng nóng ngay sau khi thi xong: 800+ thưởng 100K, 900+ thưởng 200K, 950+ thưởng 300K</li>
  </ul>
  <div class="cta">
-  <a class="btn" data-note="trialNoteFee" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
-  <a class="btn ghost" data-note="trialNoteFee" href="https://m.me/playtoeic">Nhắn Messenger</a>
+  <a class="btn" data-note="trialNoteFee" href="https://ig.me/m/playtoeic">Học thử qua Instagram</a>
+  <a class="btn ghost" data-note="trialNoteFee" href="https://m.me/playtoeic">Nhắn qua Messenger</a>
  </div>
  <p class="note" id="trialNoteFee" aria-live="polite"></p>
 </section>
@@ -484,7 +498,7 @@ nav a.keep:hover{background:var(--cta-h)}
   </fieldset>
   <div class="cta">
    <a class="btn ask" href="https://ig.me/m/playtoeic">Tư vấn khung giờ này</a>
-   <a class="btn ghost ask" href="https://m.me/playtoeic">Nhắn Messenger</a>
+   <a class="btn ghost ask" href="https://m.me/playtoeic">Nhắn qua Messenger</a>
   </div>
   <p class="note" id="askNote" aria-live="polite"></p>
   <p class="note">Có ca tối cho người đi làm. Buổi học thử xếp theo khung giờ bạn chọn. Nghỉ Tết, lễ theo lịch Nhà nước.</p>
@@ -502,8 +516,8 @@ nav a.keep:hover{background:var(--cta-h)}
   <p class="note" style="margin-top:8px">Gần Học viện Ngoại giao, ĐH Ngoại thương, ĐH Luật. Tìm “<a href="https://www.google.com/maps/search/Playtoeic">Playtoeic</a>” trên Google Maps.</p>
   <figure class="real"><img src="img/that-mat-tien.jpg" width="924" height="1640" loading="lazy" alt="Mặt tiền PLAY TOEIC ban ngày: biển PLAY TOEIC trắng, cửa gỗ mở"><figcaption>Mặt tiền số 66/23/82 Chùa Láng</figcaption></figure>
   <div class="cta">
-   <a class="btn" id="trial" data-note="trialNote" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
-   <a class="btn ghost" data-note="trialNote" href="https://m.me/playtoeic">Nhắn Messenger</a>
+   <a class="btn" id="trial" data-note="trialNote" href="https://ig.me/m/playtoeic">Học thử qua Instagram</a>
+   <a class="btn ghost" data-note="trialNote" href="https://m.me/playtoeic">Nhắn qua Messenger</a>
    <a class="btn ghost" href="https://www.google.com/maps/search/Playtoeic">Chỉ đường</a>
   </div>
   <p class="note" id="trialNote" aria-live="polite"></p>
@@ -529,8 +543,13 @@ nav a.keep:hover{background:var(--cta-h)}
    <p>Xem thêm feedback và phiếu điểm ở mục tin nổi bật trên <a href="https://www.instagram.com/playtoeic/">Instagram</a>, <a href="https://www.facebook.com/playtoeic/">Facebook</a> và <a href="https://www.tiktok.com/@playtoeic">TikTok</a>.</p>
   </div>
   <div class="cards">
+   <figure class="top"><span class="stk" aria-hidden="true">Cao nhất 970!</span><img src="img/diem-970.jpg" width="1205" height="566" loading="lazy" alt="Phiếu điểm TOEIC 970 của học viên Dinh Nguyen Diem Trinh: Listening 495, Reading 475; ảnh và ngày sinh đã che"><figcaption><b>Diễm Trinh, 970</b>L 495, R 475</figcaption></figure>
    <figure><img src="img/diem-870.webp" width="1080" height="1350" loading="lazy" alt="Phiếu điểm TOEIC 870 của học viên Hà Vi: Listening 440, Reading 430, thi ngày 20/11"><figcaption><b>Hà Vi, 870</b>L 440, R 430, thi 20/11</figcaption></figure>
    <figure><img src="img/diem-725.webp" width="1080" height="1350" loading="lazy" alt="Phiếu điểm TOEIC 725 của học viên Thùy Linh: Listening 385, Reading 340, thi ngày 31/10"><figcaption><b>Thùy Linh, 725</b>L 385, R 340, thi 31/10</figcaption></figure>
+   <figure class="w"><img src="img/diem-840.jpg" width="1265" height="662" loading="lazy" alt="Phiếu điểm TOEIC 840 của học viên Nguyen Minh Viet: Listening 445, Reading 395"><figcaption><b>840</b>L 445, R 395</figcaption></figure>
+   <figure class="w"><img src="img/diem-780.jpg" width="1220" height="560" loading="lazy" alt="Phiếu điểm TOEIC 780 của học viên Tran Van Hoang: Listening 395, Reading 385"><figcaption><b>780</b>L 395, R 385</figcaption></figure>
+   <figure class="w"><img src="img/pd-815-740-820.jpg" width="1414" height="2000" loading="lazy" alt="Ba phiếu điểm TOEIC: Nguyen Minh Hoa 815, Nguyen Thao Van 740, Hoang Trong Hiep 820; ảnh và ngày sinh đã che"><figcaption><b>815, 740 và 820</b></figcaption></figure>
+   <figure class="w"><img src="img/pd-730.jpg" width="2390" height="1250" loading="lazy" alt="Phiếu điểm TOEIC Nguyen Hong Ngoc 730, Listening 380, Reading 350; ảnh, số CCCD và ngày sinh đã che"><figcaption><b>730</b>L 380, R 350</figcaption></figure>
   </div>
   <div class="voices" style="grid-column:1/-1">
    <div class="msgs">
@@ -624,6 +643,19 @@ nav a.keep:hover{background:var(--cta-h)}
  </figure>
 </section>
 
+<section class="social" aria-labelledby="mxh">
+ <div class="wrap">
+  <h2 id="mxh">Hơn 1.300 lượt theo dõi trên 4 kênh</h2>
+  <p class="note" style="margin-top:10px">Chụp từ các trang của PLAY TOEIC ngày 20/12/2026. Bấm vào ảnh để mở trang.</p>
+  <div class="grid">
+   <figure class="th"><a href="https://www.threads.com/@playtoeic/post/DQyEzywkixG"><img src="img/mxh-threads.jpg" width="1920" height="1251" loading="lazy" alt="Bài Threads của playtoeic ngày 08/11/2025: Top 10 bức tranh ám ảnh nhất TOEIC Part 1 và từ vựng đi kèm, 478 lượt thích, 76 lượt đăng lại, 94 lượt chia sẻ"></a><figcaption><b>478</b>lượt thích cho bài từ vựng Part 1 trên Threads, 16,7K lượt xem</figcaption></figure>
+   <figure class="tk"><a href="https://www.tiktok.com/@playtoeic"><img src="img/mxh-tiktok.jpg" width="1160" height="220" loading="lazy" alt="Trang TikTok PLAY TOEIC: 584 follower, 4278 lượt thích"></a><figcaption><b>584</b>follower và 4.278 lượt thích trên TikTok</figcaption></figure>
+   <figure class="ig"><a href="https://www.instagram.com/playtoeic/"><img src="img/mxh-ig.jpg" width="2440" height="660" loading="lazy" alt="Trang Instagram playtoeic: 131 người theo dõi, giáo viên 975/990, ký cam kết đầu ra 800+ bằng văn bản"></a><figcaption><b>131</b>người theo dõi Instagram, nơi đăng phiếu điểm và feedback</figcaption></figure>
+   <figure class="fb"><a href="https://www.facebook.com/playtoeic/"><img src="img/mxh-fb.jpg" width="2700" height="1320" loading="lazy" alt="Trang Facebook PLAY TOEIC - Chùa Láng Hà Nội, 180 người theo dõi, ảnh bìa học viên đạt 800+ với các điểm 970, 870, 865, 840, 820"></a><figcaption><b>180</b>người theo dõi trang Facebook</figcaption></figure>
+  </div>
+ </div>
+</section>
+
 <div class="meadow">
  <svg class="crest" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 140V64C240 14 480 92 760 52C1040 12 1240 72 1460 30V140Z" fill="url(#grassg)" filter="url(#turf)"/></svg>
  <svg class="rest" viewBox="0 0 240 170" aria-hidden="true" style="left:4%;top:-24px;width:120px"><use href="#cloud"/></svg>
@@ -631,8 +663,8 @@ nav a.keep:hover{background:var(--cta-h)}
 <footer>
  <div class="wrap"><span>PLAY TOEIC, lò luyện chứng chỉ tiếng Anh đầu ra cho sinh viên và dân văn phòng</span><span>Học thử 1 buổi miễn phí</span>
   <div class="cta">
-   <a class="btn" data-note="trialNoteEnd" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
-   <a class="btn ghost" data-note="trialNoteEnd" href="https://m.me/playtoeic">Nhắn Messenger</a>
+   <a class="btn" data-note="trialNoteEnd" href="https://ig.me/m/playtoeic">Học thử qua Instagram</a>
+   <a class="btn ghost" data-note="trialNoteEnd" href="https://m.me/playtoeic">Nhắn qua Messenger</a>
   </div>
   <p class="note" id="trialNoteEnd" aria-live="polite" style="flex-basis:100%"></p>
  </div>
