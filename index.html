@@ -79,6 +79,8 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 .hero h1{font-size:clamp(2rem,4.3vw,3.8rem);line-height:1.06;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
 .hero p{font-size:clamp(1.05rem,1.4vw,1.22rem);max-width:40ch;margin-top:16px;color:var(--mute)}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .fee-line{color:var(--ink)}.hero .fee-line b{color:var(--navy)}.hero .fee-line a{color:var(--navy);font-weight:700}
 .ride{position:relative;padding-top:clamp(40px,6vw,80px)}
 .ride .cloud{position:absolute;z-index:0;left:-8%;top:-4%;width:116%;height:auto;--t:6s;--dy:-26px;--dx:0px}
 .hill{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:clamp(150px,18vw,260px);z-index:0}
@@ -146,16 +148,6 @@ input[type=range]{width:100%;accent-color:var(--cta);height:44px;margin:0}
 .cards figcaption b{display:block;color:var(--ink)}
 .teach{margin:24px 0 0;max-width:340px}.teach img{width:100%;border-radius:20px;box-shadow:var(--sh-soft)}
 
-/* social */
-.social .grid{display:grid;grid-auto-flow:row dense;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:36px;align-items:start}
-.social figure{margin:0;background:var(--card);border-radius:var(--r-card);padding:clamp(12px,1.4vw,16px);box-shadow:var(--sh-card)}
-.social figure img{border-radius:12px;width:100%}
-.social figcaption{margin-top:12px;font-size:.95rem}
-.social figcaption b{font-family:var(--font-display);font-size:1.6rem;margin-right:8px;color:var(--cta)}
-.social .th{grid-column:span 7;grid-row:span 2}
-.social .ig,.social .fb{grid-column:span 5}
-.social .tk{grid-column:span 12}
-
 /* voices */
 .msgs,.sheets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px;align-items:start}
 .sheets{margin-top:24px}
@@ -211,6 +203,7 @@ input[type=range]{width:100%;accent-color:var(--cta);height:44px;margin:0}
 .calc .res b{display:block;font-size:clamp(2.8rem,5vw,4.4rem);color:var(--cta)}
 .calc .res span{color:var(--mute)}
 .promo{margin-top:20px}
+#hoc-phi .cta{margin-top:24px}
 .terms{margin:12px 0 0;padding-left:1.2em;display:grid;gap:8px;font-weight:400}
 
 /* chips */
@@ -303,7 +296,6 @@ nav a.keep:hover{background:var(--cta-h)}
 
 @media (max-width:900px){
  .msgs,.sheets{grid-template-columns:repeat(2,minmax(0,1fr))}
- .social .th,.social .tk,.social .ig,.social .fb{grid-column:1/-1;grid-row:auto}
  .hero,.promise,.proof .wrap,.lesson .wrap,.app .shots,.sched,.mock .wrap,.visit,.sponsor figure{grid-template-columns:minmax(0,1fr)}
  .facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
  .levels{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -315,7 +307,6 @@ nav a.keep:hover{background:var(--cta-h)}
  .path li{grid-template-columns:40px minmax(0,1fr)}
  .path li .g{grid-column:2;justify-self:start}
  .week{gap:4px;padding:8px}.day{min-height:120px;padding-inline:2px}.day .slot{font-size:.7rem}
- .cards{grid-template-columns:minmax(0,1fr)}
  .hero .logo{width:min(72%,260px)}
  .sky .hide-s{display:none}
  .visit dl{grid-template-columns:minmax(0,1fr);gap:4px}.visit dd{margin-bottom:12px}
@@ -355,11 +346,11 @@ nav a.keep:hover{background:var(--cta-h)}
    <a class="brand" href="#top" rel="home" id="top"><img src="img/logo-vuong.png" alt="" width="44" height="44">PLAY TOEIC</a>
    <nav aria-label="Mục chính">
     <a href="#cam-ket">Cam kết</a>
-    <a href="#hv">Học viên</a>
     <a href="#hoc-phi">Học phí</a>
     <a href="#lich-hoc">Lịch học</a>
-    <a href="#lo-trinh">Lộ trình</a>
     <a href="#dia-chi">Địa chỉ</a>
+    <a href="#hv">Học viên</a>
+    <a href="#lo-trinh">Lộ trình</a>
     <a class="keep" data-note="trialNoteTop" href="https://ig.me/m/playtoeic">Học thử</a>
    </nav>
   </header>
@@ -368,10 +359,11 @@ nav a.keep:hover{background:var(--cta-h)}
    <div>
     <img class="logo" src="img/logo.png" width="1536" height="1024" alt="Logo PLAY TOEIC: con cáo đeo kính đọc sách, chữ PLAYTOEIC kiểu pixel màu hồng">
     <h1>Luyện TOEIC 4 tháng, ký cam kết đầu ra 800+</h1>
+    <p class="fee-line"><b>Học phí trọn khóa 54 buổi: 3tr trực tiếp, 2,5tr online</b> (ưu đãi đến 31/12). <a href="#hoc-phi">Xem chi tiết</a></p>
     <p>TOEIC Nghe và Đọc, lớp nhỏ ở Chùa Láng, học trực tiếp hoặc online. Học thử 1 buổi miễn phí rồi hẵng quyết.</p>
     <div class="cta">
      <a class="btn" data-note="trialNoteTop" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
-     <a class="btn ghost" href="#hoc-phi">Xem học phí</a>
+     <a class="btn ghost" data-note="trialNoteTop" href="https://m.me/playtoeic">Nhắn Messenger</a>
     </div>
     <p class="note" id="trialNoteTop" aria-live="polite"></p>
    </div>
@@ -415,10 +407,10 @@ nav a.keep:hover{background:var(--cta-h)}
 
 <section class="wrap promise" id="cam-ket" aria-labelledby="ck">
  <div>
-  <h2 id="ck">Cam kết đầu ra đúng năng lực của bạn, cao nhất trong khả năng của bạn</h2>
-  <p class="lead">Nhận bản cam kết ngay khi đóng học phí. <b>Không đạt thì học lại miễn phí 1 khóa.</b></p>
+  <h2 id="ck">Cam kết đầu ra theo điểm đầu vào của bạn</h2>
+  <p class="lead">Làm bài test 35 câu hoặc học thử, chúng mình chốt mốc cam kết (từ 450+ đến 850+) và ký ngay khi đóng học phí. <b>Không đạt thì học lại miễn phí 1 khóa.</b></p>
   <div class="marks" aria-label="Các mốc cam kết"><span>450+</span><span>500+</span><span>550+</span><span>600+</span><span>650+</span><span>700+</span><span>750+</span><span>800+</span><span>850+</span></div>
-  <p class="note" >Điều kiện duy nhất: không nghỉ quá 5 buổi. Lỡ thiếu bài tập thì cứ bù trong vòng 7 ngày (đã thấy chỗ nào dễ tính thế này chưa nè?)</p>
+  <p class="note">Điều kiện: nghỉ không quá 5 buổi và bù bài tập trong 7 ngày.</p>
   <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdYvm8jb06njY41duq-P2kEaajg68RY6Uf0Yntm-kBDm6-2sg/viewform">Tự test trình độ 35 câu</a>
  </div>
  <ol class="steps">
@@ -426,88 +418,6 @@ nav a.keep:hover{background:var(--cta-h)}
   <li><div><h3>Học thử rồi chọn lớp</h3><p>Bạn học thử 1 buổi, online hoặc trực tiếp, rồi chúng mình xếp lịch. Ưng thì bạn đóng học phí.</p></div></li>
   <li><div><h3>Nhận cam kết và tài khoản app</h3><p>Đăng ký xong là cầm ngay bản cam kết nóng hổi trên tay. Truy cập app luôn để ôn từ vựng, nghe, đề trước khi khóa học chính thức bắt đầu.</p></div></li>
  </ol>
-</section>
-
-<section class="proof" aria-labelledby="pd">
- <div class="wrap">
-  <div>
-   <div class="score big">975<small>/990</small></div>
-   <h2 id="pd">Giáo viên 975 điểm, phiếu điểm học viên dán kín cả bảng</h2>
-   <figure class="teach"><img src="img/that-giao-vien.jpg" width="1080" height="1080" loading="lazy" alt="Cô giáo PLAY TOEIC cầm Sách bài tập PLAYTOEIC, chỉ vào bảng phiếu điểm học viên ở trung tâm"><figcaption>Cô giáo bên bảng phiếu điểm ở trung tâm</figcaption></figure>
-   <p>Giáo viên 975/990 từ tháng 9/2025, hơn 3 năm dạy TOEIC. Điểm học viên đã đạt:</p>
-   <div class="list" aria-label="Điểm học viên"><span>970</span><span>870</span><span>865</span><span>840</span><span>820</span><span>815</span><span>780</span><span>750</span><span>740</span><span>730</span><span>725</span></div>
-   <p>Xem thêm feedback và phiếu điểm ở mục tin nổi bật trên <a href="https://www.instagram.com/playtoeic/">Instagram</a>, <a href="https://www.facebook.com/playtoeic/">Facebook</a> và <a href="https://www.tiktok.com/@playtoeic">TikTok</a>.</p>
-  </div>
-  <div class="cards">
-   <figure><img src="img/diem-870.webp" width="1080" height="1350" loading="lazy" alt="Phiếu điểm TOEIC 870 của học viên Hà Vi: Listening 440, Reading 430, thi ngày 20/11"><figcaption><b>Hà Vi, 870</b>L 440, R 430, thi 20/11</figcaption></figure>
-   <figure><img src="img/diem-725.webp" width="1080" height="1350" loading="lazy" alt="Phiếu điểm TOEIC 725 của học viên Thùy Linh: Listening 385, Reading 340, thi ngày 31/10"><figcaption><b>Thùy Linh, 725</b>L 385, R 340, thi 31/10</figcaption></figure>
-  </div>
- </div>
-</section>
-
-<section class="social" aria-labelledby="mxh">
- <div class="wrap">
-  <h2 id="mxh">Hơn 1.300 lượt theo dõi trên 4 kênh</h2>
-  <p class="note" style="margin-top:10px">Chụp từ các trang của PLAY TOEIC ngày 20/12/2026. Bấm vào ảnh để mở trang.</p>
-  <div class="grid">
-   <figure class="th"><a href="https://www.threads.com/@playtoeic/post/DQyEzywkixG"><img src="img/mxh-threads.jpg" width="1920" height="1251" loading="lazy" alt="Bài Threads của playtoeic ngày 08/11/2025: Top 10 bức tranh ám ảnh nhất TOEIC Part 1 và từ vựng đi kèm, 478 lượt thích, 76 lượt đăng lại, 94 lượt chia sẻ"></a><figcaption><b>478</b>lượt thích cho bài từ vựng Part 1 trên Threads, 16,7K lượt xem</figcaption></figure>
-   <figure class="tk"><a href="https://www.tiktok.com/@playtoeic"><img src="img/mxh-tiktok.jpg" width="1160" height="220" loading="lazy" alt="Trang TikTok PLAY TOEIC: 584 follower, 4278 lượt thích"></a><figcaption><b>584</b>follower và 4.278 lượt thích trên TikTok</figcaption></figure>
-   <figure class="ig"><a href="https://www.instagram.com/playtoeic/"><img src="img/mxh-ig.jpg" width="2440" height="660" loading="lazy" alt="Trang Instagram playtoeic: 131 người theo dõi, giáo viên 975/990, ký cam kết đầu ra 800+ bằng văn bản"></a><figcaption><b>131</b>người theo dõi Instagram, nơi đăng phiếu điểm và feedback</figcaption></figure>
-   <figure class="fb"><a href="https://www.facebook.com/playtoeic/"><img src="img/mxh-fb.jpg" width="2700" height="1320" loading="lazy" alt="Trang Facebook PLAY TOEIC - Chùa Láng Hà Nội, 180 người theo dõi, ảnh bìa học viên đạt 800+ với các điểm 970, 870, 865, 840, 820"></a><figcaption><b>180</b>người theo dõi trang Facebook</figcaption></figure>
-  </div>
- </div>
-</section>
-
-<section class="voices" aria-labelledby="hv">
- <div class="wrap">
-  <h2 id="hv">Học viên nhắn gì sau khi thi</h2>
-  <p class="note" style="margin-top:10px">Chụp từ tin nhắn học viên gửi chúng mình. Phiếu điểm đã che ngày sinh, số định danh và ảnh.</p>
-  <div class="msgs">
-   <figure><span class="stk" aria-hidden="true">vượt aim</span><img src="img/fb-750.jpg" width="1170" height="910" loading="lazy" alt="Tin nhắn học viên Duy Lê: thi được 750, từ quên hết kiến thức đến vượt aim, học để promote"><figcaption>750 điểm, “từ quên hết kiến thức đến vượt aim”</figcaption></figure>
-   <figure><span class="stk" aria-hidden="true">hơn aim 130</span><img src="img/fb-730.jpg" width="1170" height="1298" loading="lazy" alt="Tin nhắn học viên Ngọc: bỏ tiếng Anh lâu, chỉ dám đặt aim 600, được 730"><figcaption>Đặt aim 600, thi được 730</figcaption></figure>
-   <figure><span class="stk" aria-hidden="true">hiểu bài</span><img src="img/fb-tu-dau.jpg" width="984" height="735" loading="lazy" alt="Tin nhắn học viên: từ một người không biết gì tiếng Anh đến đọc hiểu được bài ngắn và giải thích được vì sao chọn đáp án đúng"><figcaption>Từ không biết gì đến tự giải thích được đáp án</figcaption></figure>
-   <figure><span class="stk" aria-hidden="true">chốt đơn</span><img src="img/fb-hoc-thu.jpg" width="1150" height="490" loading="lazy" alt="Tin nhắn bạn học thử: bài giảng dễ hiểu, quyết định đăng ký học luôn"><figcaption>Học thử xong đăng ký luôn</figcaption></figure>
-  </div>
-  <div class="sheets">
-   <figure><span class="stk" aria-hidden="true">970!</span><img src="img/pd-780-970-840.jpg" width="1414" height="2000" loading="lazy" alt="Ba phiếu điểm TOEIC: Tran Van Hoang 780, Dinh Nguyen Diem Trinh 970, Nguyen Minh Viet 840; ảnh và ngày sinh đã che"><figcaption>780, 970 và 840</figcaption></figure>
-   <figure><img src="img/pd-815-740-820.jpg" width="1414" height="2000" loading="lazy" alt="Ba phiếu điểm TOEIC: Nguyen Minh Hoa 815, Nguyen Thao Van 740, Hoang Trong Hiep 820; ảnh và ngày sinh đã che"><figcaption>815, 740 và 820</figcaption></figure>
-   <figure class="w"><img src="img/pd-730.jpg" width="2390" height="1250" loading="lazy" alt="Phiếu điểm TOEIC Nguyen Hong Ngoc 730, Listening 380, Reading 350; ảnh, số CCCD và ngày sinh đã che"><figcaption>730: Listening 380, Reading 350</figcaption></figure>
-  </div>
- </div>
-</section>
-
-<section class="lesson" aria-labelledby="bh">
- <div class="wrap">
-  <div>
-   <h2 id="bh">120 phút = 2 tiếng giáo viên sát sao, sửa từng bạn</h2>
-   <div class="clock" role="img" aria-label="Mỗi ngày cày cuốc 2 tiếng, 1 tuần 6 tiếng">
-    <div class="run"><span>Mỗi ngày cày cuốc 2 tiếng, 1 tuần 6 tiếng</span></div>
-    <div class="mins" aria-hidden="true"><span>0'</span><span>30'</span><span>60'</span><span>90'</span><span>120'</span></div>
-   </div>
-   <p class="note" style="margin-top:12px">Lớp chỉ 7-12 bạn nên bài của ai cũng được xem và sửa ngay tại lớp.</p>
-   <div class="digger" aria-hidden="true"><img src="img/logo-vuong.png" alt="" width="84" height="84"><svg class="hoe" viewBox="0 0 60 90"><rect class="shaft" x="27" y="10" width="6" height="78" rx="3"/><path class="blade" d="M26 6v14L52 40 58 28z"/></svg><span>Cày cuốc nè!</span></div>
-   <figure class="real"><img src="img/that-lop-hoc.jpg" width="1080" height="1080" loading="lazy" alt="Lớp học ở PLAY TOEIC chụp từ phía sau: các bạn làm bài, màn chiếu chữ PLAYTOEIC"><figcaption>Lớp học ở Chùa Láng</figcaption></figure>
-  </div>
-  <div class="perks">
-   <div><h3>Kèm 1-1 mọi buổi tối</h3><p>Giáo viên kèm riêng tất cả các tối trong tuần, miễn phí. Mất gốc hay ở nhà khó tập trung thì cứ qua lớp với chúng mình.</p></div>
-   <div><h3>App học TOEIC riêng</h3><p>Bài tập nằm hết trên app, từ vựng được gặp lại nhiều lần theo nhiều kiểu.</p></div>
-   <div><h3>Lỡ buổi vẫn học lại được</h3><p>Buổi nào cũng có record, xem lại trong 10 ngày.</p></div>
-   <div><h3>Phòng học riêng</h3><p>Tivi 75 inch, loa trần, bàn ghế riêng từng bạn, có chỗ để xe.</p></div>
-   <figure class="real"><img src="img/that-phong-1.jpg" width="1169" height="1537" loading="lazy" alt="Phòng học PLAY TOEIC: tivi lớn trên tường, bàn gấp đen, ghế riêng từng bạn, rèm xám"><figcaption>Phòng học ở trung tâm</figcaption></figure>
-   <figure class="real"><img src="img/that-phong-2.jpg" width="1169" height="1702" loading="lazy" alt="Một phòng học khác của PLAY TOEIC: sàn gỗ, tivi treo tường, bàn ghế gấp đen"><figcaption>Một phòng học khác, sàn gỗ</figcaption></figure>
-  </div>
- </div>
-</section>
-
-<section class="wrap app" id="app" aria-labelledby="ap">
- <h2 id="ap">App luyện TOEIC của riêng PLAY</h2>
- <p class="lede">Về nhà vẫn có bài để làm: 11 dạng luyện, 20 đề thi thử, mở trên điện thoại hay laptop đều được.</p>
- <div class="shots">
-  <figure class="s1"><img src="img/app-bai-tap.jpg" width="1519" height="725" loading="lazy" alt="Màn hình chính app PLAY TOEIC: 11 ô dạng bài gồm điền khuyết, luyện nghe, luyện đọc, ngữ pháp, từ vựng, thi thử"><figcaption>Điền khuyết 31 bài, nghe 60 bài, đọc 60 bài, ngữ pháp 28 bài, từ vựng 128 bài, thi thử 20 đề.</figcaption></figure>
-  <figure class="s2"><img src="img/app-tu-vung.jpg" width="699" height="962" loading="lazy" alt="Game 150 cặp từ chai mặt trong app: nối cặp từ đồng nghĩa như itinerary với travel schedule"><figcaption>Game 150 cặp từ “chai mặt”: nối cặp, trắc nghiệm, lật thẻ, điền khuyết.</figcaption></figure>
-  <figure class="s3"><img src="img/app-luyen-nghe.jpg" width="1372" height="869" loading="lazy" alt="Bài luyện nghe Part 3 trong app: nghe lượt 1, chốt đáp án rồi nghe lượt 2"><figcaption>Luyện nghe theo lượt: tự làm trước, chốt đáp án rồi nghe lại để soát.</figcaption></figure>
- </div>
- <p class="note">Đăng ký khóa học là có tài khoản app. Học xong khóa vẫn dùng app để ôn trước ngày thi.</p>
 </section>
 
 <section class="wrap" id="hoc-phi" aria-labelledby="hp">
@@ -545,6 +455,11 @@ nav a.keep:hover{background:var(--cta-h)}
  <ul class="terms">
   <li>Thưởng nóng ngay sau khi thi xong: 800+ thưởng 100K, 900+ thưởng 200K, 950+ thưởng 300K</li>
  </ul>
+ <div class="cta">
+  <a class="btn" data-note="trialNoteFee" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
+  <a class="btn ghost" data-note="trialNoteFee" href="https://m.me/playtoeic">Nhắn Messenger</a>
+ </div>
+ <p class="note" id="trialNoteFee" aria-live="polite"></p>
 </section>
 
 <section class="wrap sched" id="lich-hoc" aria-labelledby="lh">
@@ -566,7 +481,10 @@ nav a.keep:hover{background:var(--cta-h)}
     <label><input type="checkbox" name="h" id="h20" value="20h15-22h15"><span>20h15-22h15</span></label>
    </div>
   </fieldset>
-  <a class="btn" id="ask" href="https://ig.me/m/playtoeic">Tư vấn khung giờ này</a>
+  <div class="cta">
+   <a class="btn ask" href="https://ig.me/m/playtoeic">Tư vấn khung giờ này</a>
+   <a class="btn ghost ask" href="https://m.me/playtoeic">Nhắn Messenger</a>
+  </div>
   <p class="note" id="askNote" aria-live="polite"></p>
   <p class="note">Có ca tối cho người đi làm. Chúng mình sẽ xếp lịch học thử theo các khung giờ bạn chọn. Nghỉ Tết, lễ theo lịch Nhà nước.</p>
  </div>
@@ -574,6 +492,86 @@ nav a.keep:hover{background:var(--cta-h)}
   <div class="week" id="week" aria-hidden="true"></div>
   <p class="out" id="out" aria-live="polite"></p>
  </div>
+</section>
+
+<section class="wrap visit" id="dia-chi" aria-labelledby="dc">
+ <div>
+  <h2 id="dc">Chúng mình ở đây nè</h2>
+  <p class="addr">Số 66 ngách 23 ngõ 82 Chùa Láng, Đống Đa, Hà Nội</p>
+  <p class="note" style="margin-top:8px">Gần Học viện Ngoại giao, ĐH Ngoại thương, ĐH Luật. Tìm “<a href="https://www.google.com/maps/search/Playtoeic">Playtoeic</a>” trên Google Maps.</p>
+  <figure class="real"><img src="img/that-mat-tien.jpg" width="924" height="1640" loading="lazy" alt="Mặt tiền PLAY TOEIC ban ngày: biển PLAY TOEIC trắng, cửa gỗ mở"><figcaption>Mặt tiền số 66/23/82 Chùa Láng</figcaption></figure>
+  <div class="cta">
+   <a class="btn" id="trial" data-note="trialNote" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
+   <a class="btn ghost" data-note="trialNote" href="https://m.me/playtoeic">Nhắn Messenger</a>
+   <a class="btn ghost" href="https://www.google.com/maps/search/Playtoeic">Chỉ đường</a>
+  </div>
+  <p class="note" id="trialNote" aria-live="polite"></p>
+ </div>
+ <dl>
+  <dt>Mở cửa</dt><dd>9h-22h, thứ 2 đến thứ 7</dd>
+  <dt>Instagram</dt><dd><a href="https://www.instagram.com/playtoeic/">@playtoeic</a></dd>
+  <dt>Facebook</dt><dd><a href="https://www.facebook.com/playtoeic/">PLAY TOEIC, Chùa Láng Hà Nội</a></dd>
+  <dt>TikTok</dt><dd><a href="https://www.tiktok.com/@playtoeic">@playtoeic</a>, từ vựng TOEIC theo chủ đề</dd>
+  <dt>Tư vấn</dt><dd>Nhắn Instagram hoặc Messenger, để lại số điện thoại; chúng mình sẽ gọi hoặc nhắn Zalo cho bạn nha</dd>
+ </dl>
+</section>
+
+<section class="proof" aria-labelledby="hv">
+ <div class="wrap">
+  <div>
+   <h2 id="hv">Kết quả học viên</h2>
+   <p>Điểm học viên đã đạt:</p>
+   <div class="list" aria-label="Điểm học viên"><span>970</span><span>870</span><span>865</span><span>840</span><span>820</span><span>815</span><span>780</span><span>750</span><span>740</span><span>730</span><span>725</span></div>
+   <div class="score big" style="margin-top:28px">975<small>/990</small></div>
+   <p>Giáo viên 975/990 từ tháng 9/2025, hơn 3 năm dạy TOEIC.</p>
+   <p>Xem thêm feedback và phiếu điểm ở mục tin nổi bật trên <a href="https://www.instagram.com/playtoeic/">Instagram</a>, <a href="https://www.facebook.com/playtoeic/">Facebook</a> và <a href="https://www.tiktok.com/@playtoeic">TikTok</a>.</p>
+  </div>
+  <div class="cards">
+   <figure><img src="img/diem-870.webp" width="1080" height="1350" loading="lazy" alt="Phiếu điểm TOEIC 870 của học viên Hà Vi: Listening 440, Reading 430, thi ngày 20/11"><figcaption><b>Hà Vi, 870</b>L 440, R 430, thi 20/11</figcaption></figure>
+   <figure><img src="img/diem-725.webp" width="1080" height="1350" loading="lazy" alt="Phiếu điểm TOEIC 725 của học viên Thùy Linh: Listening 385, Reading 340, thi ngày 31/10"><figcaption><b>Thùy Linh, 725</b>L 385, R 340, thi 31/10</figcaption></figure>
+  </div>
+  <div class="voices" style="grid-column:1/-1">
+   <div class="msgs">
+    <figure><span class="stk" aria-hidden="true">vượt aim</span><img src="img/fb-750.jpg" width="1170" height="910" loading="lazy" alt="Tin nhắn học viên Duy Lê: thi được 750, từ quên hết kiến thức đến vượt aim, học để promote"><figcaption>750 điểm, “từ quên hết kiến thức đến vượt aim”</figcaption></figure>
+    <figure><span class="stk" aria-hidden="true">hơn aim 130</span><img src="img/fb-730.jpg" width="1170" height="1298" loading="lazy" alt="Tin nhắn học viên Ngọc: bỏ tiếng Anh lâu, chỉ dám đặt aim 600, được 730"><figcaption>Đặt aim 600, thi được 730</figcaption></figure>
+    <figure><span class="stk" aria-hidden="true">hiểu bài</span><img src="img/fb-tu-dau.jpg" width="984" height="735" loading="lazy" alt="Tin nhắn học viên: từ một người không biết gì tiếng Anh đến đọc hiểu được bài ngắn và giải thích được vì sao chọn đáp án đúng"><figcaption>Từ không biết gì đến tự giải thích được đáp án</figcaption></figure>
+    <figure><span class="stk" aria-hidden="true">chốt đơn</span><img src="img/fb-hoc-thu.jpg" width="1150" height="490" loading="lazy" alt="Tin nhắn bạn học thử: bài giảng dễ hiểu, quyết định đăng ký học luôn"><figcaption>Học thử xong đăng ký luôn</figcaption></figure>
+   </div>
+   <p class="note" style="margin-top:16px">Chụp từ tin nhắn học viên gửi chúng mình. Phiếu điểm đã che ngày sinh, số định danh và ảnh.</p>
+  </div>
+ </div>
+</section>
+
+<section class="lesson" aria-labelledby="bh">
+ <div class="wrap">
+  <div>
+   <h2 id="bh">120 phút = 2 tiếng giáo viên sát sao, sửa từng bạn</h2>
+   <div class="clock" role="img" aria-label="Mỗi ngày cày cuốc 2 tiếng, 1 tuần 6 tiếng">
+    <div class="run"><span>Mỗi ngày cày cuốc 2 tiếng, 1 tuần 6 tiếng</span></div>
+    <div class="mins" aria-hidden="true"><span>0'</span><span>30'</span><span>60'</span><span>90'</span><span>120'</span></div>
+   </div>
+   <p class="note" style="margin-top:12px">Lớp chỉ 7-12 bạn nên bài của ai cũng được xem và sửa ngay tại lớp.</p>
+   <div class="digger" aria-hidden="true"><img src="img/logo-vuong.png" alt="" width="84" height="84"><svg class="hoe" viewBox="0 0 60 90"><rect class="shaft" x="27" y="10" width="6" height="78" rx="3"/><path class="blade" d="M26 6v14L52 40 58 28z"/></svg><span>Cày cuốc nè!</span></div>
+   <figure class="real"><img src="img/that-lop-hoc.jpg" width="1080" height="1080" loading="lazy" alt="Lớp học ở PLAY TOEIC chụp từ phía sau: các bạn làm bài, màn chiếu chữ PLAYTOEIC"><figcaption>Lớp học ở Chùa Láng</figcaption></figure>
+  </div>
+  <div class="perks">
+   <div><h3>Kèm 1-1 mọi buổi tối</h3><p>Giáo viên kèm riêng tất cả các tối trong tuần, miễn phí. Mất gốc hay ở nhà khó tập trung thì cứ qua lớp với chúng mình.</p></div>
+   <div><h3>App học TOEIC riêng</h3><p>Bài tập nằm hết trên app, từ vựng được gặp lại nhiều lần theo nhiều kiểu.</p></div>
+   <div><h3>Lỡ buổi vẫn học lại được</h3><p>Buổi nào cũng có record, xem lại trong 10 ngày.</p></div>
+   <div><h3>Phòng học riêng</h3><p>Tivi 75 inch, loa trần, bàn ghế riêng từng bạn, có chỗ để xe.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="wrap app" id="app" aria-labelledby="ap">
+ <h2 id="ap">App luyện TOEIC của riêng PLAY</h2>
+ <p class="lede">Về nhà vẫn có bài để làm: 11 dạng luyện, 20 đề thi thử, mở trên điện thoại hay laptop đều được.</p>
+ <div class="shots">
+  <figure class="s1"><img src="img/app-bai-tap.jpg" width="1519" height="725" loading="lazy" alt="Màn hình chính app PLAY TOEIC: 11 ô dạng bài gồm điền khuyết, luyện nghe, luyện đọc, ngữ pháp, từ vựng, thi thử"><figcaption>Điền khuyết 31 bài, nghe 60 bài, đọc 60 bài, ngữ pháp 28 bài, từ vựng 128 bài, thi thử 20 đề.</figcaption></figure>
+  <figure class="s2"><img src="img/app-tu-vung.jpg" width="699" height="962" loading="lazy" alt="Game 150 cặp từ chai mặt trong app: nối cặp từ đồng nghĩa như itinerary với travel schedule"><figcaption>Game 150 cặp từ “chai mặt”: nối cặp, trắc nghiệm, lật thẻ, điền khuyết.</figcaption></figure>
+  <figure class="s3"><img src="img/app-luyen-nghe.jpg" width="1372" height="869" loading="lazy" alt="Bài luyện nghe Part 3 trong app: nghe lượt 1, chốt đáp án rồi nghe lượt 2"><figcaption>Luyện nghe theo lượt: tự làm trước, chốt đáp án rồi nghe lại để soát.</figcaption></figure>
+ </div>
+ <p class="note">Đăng ký khóa học là có tài khoản app. Học xong khóa vẫn dùng app để ôn trước ngày thi.</p>
 </section>
 
 <section class="wrap path" id="lo-trinh" aria-labelledby="lt">
@@ -586,7 +584,7 @@ nav a.keep:hover{background:var(--cta-h)}
   <div>
    <div class="price big">40K <small>/ lượt</small></div>
    <h2 id="tt2">Thi thử TOEIC mỗi Chủ nhật, ai cũng đăng ký được</h2>
-   <p class="free">Dành cho thí sinh tự do: dù không học cùng chúng tớ, bạn vẫn có thể thi thử chỉ với 40K.</p>
+   <p class="free">Dành cho thí sinh tự do: dù không học cùng chúng mình, bạn vẫn có thể thi thử chỉ với 40K.</p>
    <figure class="real"><img src="img/that-lam-bai.jpg" width="1254" height="1254" loading="lazy" alt="Hai học viên ngồi làm bài trên giấy ở trung tâm, chụp từ phía sau"><figcaption>Học viên làm bài ở trung tâm</figcaption></figure>
   </div>
   <dl>
@@ -626,28 +624,14 @@ nav a.keep:hover{background:var(--cta-h)}
  <svg class="crest" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 140V64C240 14 480 92 760 52C1040 12 1240 72 1460 30V140Z" fill="url(#grassg)" filter="url(#turf)"/></svg>
  <svg class="rest" viewBox="0 0 240 170" aria-hidden="true" style="left:4%;top:-24px;width:120px"><use href="#cloud"/></svg>
  <svg class="rest" viewBox="0 0 240 170" aria-hidden="true" style="right:10%;top:-60px;width:150px"><use href="#cloud"/></svg>
-<section class="wrap visit" id="dia-chi" aria-labelledby="dc">
- <div>
-  <h2 id="dc">Chúng mình ở đây nè</h2>
-  <p class="addr">Số 66 ngách 23 ngõ 82 Chùa Láng, Đống Đa, Hà Nội</p>
-  <p class="note" style="margin-top:8px">Gần Học viện Ngoại giao, ĐH Ngoại thương, ĐH Giao thông Vận tải, ĐH Luật Hà Nội, Học viện Phụ nữ Việt Nam, Học viện Báo chí và Tuyên truyền, ĐH Văn hóa Hà Nội. Trên Google Maps, tìm <a href="https://www.google.com/maps/search/Playtoeic">Playtoeic</a> là thấy chúng tớ ngay nha.</p>
-  <figure class="real"><img src="img/that-mat-tien.jpg" width="924" height="1640" loading="lazy" alt="Mặt tiền PLAY TOEIC ban ngày: biển PLAY TOEIC trắng, cửa gỗ mở"><figcaption>Mặt tiền số 66/23/82 Chùa Láng</figcaption></figure>
-  <div class="cta">
-   <a class="btn" id="trial" data-note="trialNote" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
-  </div>
-  <p class="note" id="trialNote" aria-live="polite"></p>
- </div>
- <dl>
-  <dt>Mở cửa</dt><dd>9h-22h, thứ 2 đến thứ 7</dd>
-  <dt>Instagram</dt><dd><a href="https://www.instagram.com/playtoeic/">@playtoeic</a></dd>
-  <dt>Facebook</dt><dd><a href="https://www.facebook.com/playtoeic/">PLAY TOEIC, Chùa Láng Hà Nội</a></dd>
-  <dt>TikTok</dt><dd><a href="https://www.tiktok.com/@playtoeic">@playtoeic</a>, từ vựng TOEIC theo chủ đề</dd>
-  <dt>Tư vấn</dt><dd>Nhắn Instagram hoặc Messenger, để lại số điện thoại; chúng mình sẽ gọi hoặc nhắn Zalo cho bạn nha</dd>
- </dl>
-</section>
-
 <footer>
- <div class="wrap"><span>PLAY TOEIC, lò luyện chứng chỉ tiếng Anh đầu ra cho sinh viên và dân văn phòng</span><span>Học thử 1 buổi miễn phí</span></div>
+ <div class="wrap"><span>PLAY TOEIC, lò luyện chứng chỉ tiếng Anh đầu ra cho sinh viên và dân văn phòng</span><span>Học thử 1 buổi miễn phí</span>
+  <div class="cta">
+   <a class="btn" data-note="trialNoteEnd" href="https://ig.me/m/playtoeic">Đăng ký học thử</a>
+   <a class="btn ghost" data-note="trialNoteEnd" href="https://m.me/playtoeic">Nhắn Messenger</a>
+  </div>
+  <p class="note" id="trialNoteEnd" aria-live="polite" style="flex-basis:100%"></p>
+ </div>
 </footer>
 </div>
 
@@ -721,23 +705,23 @@ nav a.keep:hover{background:var(--cta-h)}
   const on=ds.flatMap(d=>d==="246"?[0,2,4]:[1,3,5]);
   $("week").innerHTML=names.map((n,i)=>`<div class="day${i===6?" sun":""}"><b>${n}</b>${on.includes(i)?hs.map(h=>`<div class="slot">${h}</div>`).join(""):""}${i===6?`<div class="slot">Thi thử</div>`:""}</div>`).join("");
   $("out").innerHTML=!ds.length||!hs.length?`Chọn ít nhất một ngày học và một khung giờ.`
-   :`Bạn học được <b>thứ ${ds.map(d=>d.split("").join("-")).join(" hoặc ")}</b>, ca <b>${hs.join(", ")}</b>. Bấm “Tư vấn khung giờ này” để nhắn Instagram, lịch này được chép sẵn để bạn dán vào tin nhắn. Giai đoạn luyện đề có thêm buổi thi thử Chủ nhật.`;
+   :`Bạn học được <b>thứ ${ds.map(d=>d.split("").join("-")).join(" hoặc ")}</b>, ca <b>${hs.join(", ")}</b>. Bấm “Tư vấn khung giờ này”, lịch bạn chọn được chép sẵn để dán vào tin nhắn. Giai đoạn luyện đề có thêm buổi thi thử Chủ nhật.`;
   if(M)M.week();
  };
  document.querySelectorAll(".pick input").forEach(e=>e.addEventListener("change",draw));
  draw();
  document.querySelectorAll("[data-note]").forEach(a=>a.addEventListener("click",()=>{
   const msg="Chào PLAY TOEIC, mình muốn đăng ký học thử.",show=t=>{$(a.dataset.note).textContent=t};
-  try{navigator.clipboard.writeText(msg).then(()=>show("Đã chép câu “đăng ký học thử”, dán vào ô chat Instagram là chúng mình trả lời ngay."),()=>show("Nhắn: "+msg))}catch(e){show("Nhắn: "+msg)}
+  try{navigator.clipboard.writeText(msg).then(()=>show("Đã chép câu “đăng ký học thử”, dán vào ô chat là chúng mình trả lời ngay."),()=>show("Nhắn: "+msg))}catch(e){show("Nhắn: "+msg)}
  }));
- // IG links cannot carry text, so the chosen schedule goes to the clipboard on the same click
- $("ask").addEventListener("click",()=>{
+ // IG/Messenger links cannot carry text, so the chosen schedule goes to the clipboard on the same click
+ document.querySelectorAll(".ask").forEach(a=>a.addEventListener("click",()=>{
   const val=n=>[...document.querySelectorAll(`input[name=${n}]:checked`)].map(e=>e.value);
   const ds=val("d"),hs=val("h");
   const msg=ds.length&&hs.length?`Chào PLAY TOEIC, mình muốn tư vấn lớp học thứ ${ds.map(d=>d.split("").join("-")).join(" hoặc ")}, ca ${hs.join(", ")}.`:"Chào PLAY TOEIC, mình muốn tư vấn lịch học.";
   const show=t=>{$("askNote").textContent=t};
-  try{navigator.clipboard.writeText(msg).then(()=>show("Đã chép lịch bạn chọn, dán vào ô chat Instagram là gửi được."),()=>show("Nhắn kèm: "+msg))}catch(e){show("Nhắn kèm: "+msg)}
- });
+  try{navigator.clipboard.writeText(msg).then(()=>show("Đã chép lịch bạn chọn, dán vào ô chat là gửi được."),()=>show("Nhắn kèm: "+msg))}catch(e){show("Nhắn kèm: "+msg)}
+ }));
 
  if(G&&window.ScrollTrigger){
   G.registerPlugin(ScrollTrigger);
@@ -778,8 +762,6 @@ nav a.keep:hover{background:var(--cta-h)}
    G.from(".cards figure",{y:60,rotation:(i)=>i?3:-3,autoAlpha:0,duration:.9,ease,stagger:.15,scrollTrigger:{trigger:".cards",start:"top 80%"}});
 
    G.from(".proof .list span",{y:20,scale:.8,autoAlpha:0,duration:.5,ease:"back.out(2)",stagger:.07,scrollTrigger:{trigger:".proof .list",start:"top 88%"}});
-   G.set(".social figure",{y:60,rotation:(i)=>i%2?2:-2,autoAlpha:0});
-   ScrollTrigger.batch(".social figure",{start:"top 90%",once:true,onEnter:b=>G.to(b,{y:0,rotation:0,autoAlpha:1,duration:.8,ease,stagger:.12})});
 
    G.from(".run span",{scaleX:.04,ease:"none",scrollTrigger:{trigger:".lesson",start:"top 80%",end:"top 30%",scrub:.6}});
    G.set(".perks > div",{y:28,autoAlpha:0});
