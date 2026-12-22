@@ -814,6 +814,17 @@ a[href*="//m.me/"]{--ico:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%
 
    G.from(".fee",{y:50,autoAlpha:0,duration:.8,ease,stagger:.12,scrollTrigger:{trigger:".fees",start:"top 85%"}});
    G.from(".calc",{y:40,autoAlpha:0,duration:.8,ease,scrollTrigger:{trigger:".calc",start:"top 88%"}});
+   // people chips step 1-2 → 8+ once on arrival so the group discount gets noticed, then back to 1-2; a tap stops it (click, not pointerdown: swiping to scroll must not)
+   const np=[...document.querySelectorAll("input[name=np]")],pick=e=>{e.checked=true;price()};
+   let sweep,held=false;
+   const hold=()=>{held=true;if(sweep)sweep.kill()};
+   document.querySelector(".calc").addEventListener("click",hold,{once:true});
+   ScrollTrigger.create({trigger:".calc",start:"top 60%",once:true,onEnter:()=>{
+    if(held)return;
+    sweep=G.timeline({delay:.5});
+    np.forEach((e,i)=>sweep.call(pick,[e],i*.45));
+    sweep.call(pick,[np[0]],np.length*.45+.9);
+   }});
 
    G.set(".path li",{x:-24,autoAlpha:0});
    ScrollTrigger.batch(".path li",{start:"top 92%",once:true,onEnter:b=>G.to(b,{x:0,autoAlpha:1,duration:.5,ease,stagger:.07})});
@@ -823,7 +834,7 @@ a[href*="//m.me/"]{--ico:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%
    G.from(".sponsor img",{scale:1.08,autoAlpha:0,duration:1.1,ease,scrollTrigger:{trigger:".sponsor",start:"top 80%"}});
    G.from(".visit h2, .visit .addr, .visit .cta, .visit dl > *",{y:24,autoAlpha:0,duration:.6,ease,stagger:.05,scrollTrigger:{trigger:".visit",start:"top 80%"}});
 
-   return ()=>{M=null;num.nodeValue="975"};
+   return ()=>{M=null;num.nodeValue="975";if(sweep)sweep.kill()};
   });
  }
  price();
